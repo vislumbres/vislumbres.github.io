@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Vislumbres</title>
+<meta content="Vislumbres" name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="Vislumbres" property="og:site_name"/>
+<meta content="Vislumbres" property="og:title"/>
+<meta content="https://vislumbres.github.io/" property="og:url"/>
+<meta content="https://vislumbres.github.io/push.png" property="og:image"/>
+<meta content="A woman pushing a blue cart painted with a red question mark, in front of a city skyline." property="og:image:alt"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="https://vislumbres.github.io/push.png" name="twitter:image"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='34' fill='%23d3261d'/%3E%3C/svg%3E" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--paper:#fbfaf7;--ink:#161616;--mid:#6b665e;--line:#d9d4c9;--red:#d3261d;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#141312;--ink:#ece8df;--mid:#a6a095;--line:#35322d;--red:#ff6f60}}
+:root[data-theme="dark"]{--paper:#141312;--ink:#ece8df;--mid:#a6a095;--line:#35322d;--red:#ff6f60}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.22rem/1.72 Newsreader,"Iowan Old Style",Georgia,serif;-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:74rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+/* masthead */
+.mast{display:flex;flex-direction:column;align-items:center;gap:1.1rem;padding:2.6rem 0 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 20%,var(--line))}
+.brand{font:400 clamp(1.9rem,7.5vw,3.5rem)/1 "Libre Caslon Display",Georgia,serif;letter-spacing:.16em;text-indent:.16em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.mast nav{padding-bottom:1.1rem}
+.mast nav a{font:600 .74rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.24em;text-indent:.24em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.mast nav a:hover{color:var(--red)}
+/* home */
+.index{list-style:none;margin:3.2rem auto 5rem;padding:0;text-align:center}
+.index li{display:flex;flex-direction:column;align-items:center;padding:1.5rem 0 3.5rem}
+.index li>div{max-width:46rem}
+.index time{font:600 .72rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin-bottom:1rem}
+.index h2{font:400 clamp(1.7rem,4.5vw,2.5rem)/1.15 "Libre Caslon Display",Georgia,serif;text-wrap:balance;margin:0 0 .8rem}
+.index h2 a{color:var(--ink);text-decoration:none}.index h2 a:hover{color:var(--red)}
+.index .author{font-style:italic;font-weight:400;font-size:1.15rem;color:var(--mid);margin:0}
+.index .author a{text-decoration:none}
+.index p{margin:0;color:var(--mid)}
+/* essay */
+.post{max-width:44rem;margin:0 auto}
+.post .date{font:600 .72rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);text-align:center;margin:3rem 0 1.2rem}
+.post>h1:first-child{margin-top:3rem}
+.post h1{font:400 clamp(1.8rem,4.8vw,2.6rem)/1.15 "Libre Caslon Display",Georgia,serif;text-wrap:balance;text-align:center;letter-spacing:-.01em;margin:0 0 1.1rem}
+.post .byline{font:600 .78rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-align:center;margin:0 0 3rem}
+.post .byline a{text-decoration:none}
+.post .byline .au{display:block;line-height:1.5;margin-bottom:1rem}.post .byline .au:last-child{margin-bottom:0}
+.post .byline .aff{display:block;text-transform:none;letter-spacing:.03em;font-weight:400;font-size:.92rem;color:var(--mid);margin-top:.3rem}
+.post p{margin:0 0 1.3rem}
+.epigraph{margin:0 1.5rem 3rem}
+.epigraph p{font-style:italic;font-size:1.08rem;line-height:1.6;margin:0 0 .9rem}
+.epigraph footer{font:600 .72rem/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mid)}
+.epigraph + p{font-size:1.55rem;line-height:1.38;margin:0 0 2rem}
+.quote{margin:2rem 0 2.2rem 2rem;font-size:1.08rem;line-height:1.65}
+.quote p{margin:0 0 .85rem}.quote p:last-child{margin:0}
+.red{color:var(--red)}
+.gallery{display:flex;gap:1rem;align-items:flex-start;width:min(100%,calc(var(--h) * var(--sum)));margin:2.6rem auto}
+.grp{margin:0;min-width:0}.imgs{display:flex;gap:.35rem;align-items:flex-start}
+.imgs img{width:100%;height:auto;min-width:0;display:block}
+figcaption{font:600 .7rem/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);margin-top:.7rem}
+figcaption a{color:var(--ink);text-decoration-color:var(--red)}
+sup.fn{font-size:.66em;line-height:0;margin-left:.06em}
+.ref{text-decoration:none;font-weight:600}
+.sn{display:none}
+@media (min-width:80rem){
+ .sn{display:block;float:right;clear:right;width:14.5rem;margin:.3rem -17rem 1rem 0;font-size:.84rem;line-height:1.45;color:var(--mid);overflow-wrap:anywhere}
+ .sn b{color:var(--red);margin-right:.3rem}
+}
+.post h2{font:600 .74rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin:4rem 0 1.2rem}
+.refs{font-size:.95rem;line-height:1.55;color:var(--mid);padding-left:1.6rem}
+.refs li{margin:0 0 .65rem;padding-left:.3rem;overflow-wrap:anywhere}
+.refs li::marker{color:var(--red)}
+.refs li:target,.refs li.flash{background:color-mix(in srgb,var(--red) 14%,transparent)}
+footer.site{color:var(--mid);font-size:.9rem;margin-top:4rem;padding:1.4rem 0 2.5rem}
+@media (max-width:40rem){.mast{padding-top:1.8rem}.epigraph{margin-left:.5rem;margin-right:.5rem}.quote{margin-left:1rem}}
+</style>
+</head><body><div class="wrap"><header class="mast"><a class="brand" href="#/">Vislumbres</a><nav><a href="#/about">About</a></nav></header><main><article class="view post" data-title="On the events surrounding the Riemann hypothesis" id="post-on-the-events-surrounding-the-riemann-hypothesis"><p class="date">2 December 2026</p><h1>On the events surrounding the Riemann hypothesis</h1><p class="byline" style="line-height:1.8"><a href="https://www.riveramanuel.com" rel="noopener" target="_blank">Manuel Rivera</a><br/>Purdue University</p><p>As most readers of this blog probably know, on November 20, 2026, Levent Alpöge shared a Lean formalization, consisting of approximately 17 million lines of code, of a proof of the Riemann hypothesis, arguably one of the most important open problems in mathematics.</p><p>At this point, I don't think any human being has developed a comprehensive understanding of the argument behind the formal proof. There have been efforts to use AI tools to extract some local understanding of pieces of the code, and to produce human-readable (but not human-understandable, yet) versions of the argument.</p><p>The debate about the future of mathematical practice has thus intensified. This practice of sharing something that is not understood, even with the hope of extracting understanding from it in the future, is very far from how the mathematical community has historically operated. It is also very far from the tradition in which I was trained. In fact, I remember my PhD advisor once saying something along the lines of: “If you use as a step in your work a theorem or result that you don't understand, you shall pay the price.” I wonder what the price will be for posting hundreds or thousands of AI-generated pages, or millions of lines of Lean code, that are not understood.</p><p>This advice, together with Thurston's <em>On Proof and Progress in Mathematics</em>, has guided the way I approach mathematical research. I am interested in mathematics that emerges as a <em>consequence of human understanding</em>: mathematics that is deep but, in the end, feels almost obvious. From my perspective, this is the best kind of mathematics, and the kind that has the greatest potential to generate further mathematics, partly because the understanding that comes with it can be communicated and shared.</p><p>I guess we are witnessing the emergence of a different kind of mathematics: <em>mathematics produced without understanding</em>, with the hope that understanding will eventually be extracted from it. It feels to me more like archeology. Of course, there are different kinds of mathematical practice: well-digested mathematics, experimental mathematics, computational mathematics, Ramanujan-style intuition that produces beautiful conjectures without proofs. These AI-generated “dumps” may constitute yet another form.</p><p>I should say that, in this last category, the tension feels particularly strong, since human understanding, not yet achieved, could be considered part of the very essence of mathematics, and the product we are being presented with is, for the time being, largely devoid of it. It perhaps follows a familiar cultural logic: “coffee without caffeine,” “beer without alcohol,” or “democracy without popular sovereignty.”</p><p>There is something deeply dystopian about racing, competing, or seeking some kind of recognition for making public something that one does not understand. We have recently seen some examples of this in the mathematical community. I hope this practice does not flourish.</p><p>I wanted to share a few readings and videos about these events that I found interesting:</p><ol><li><p><strong>Unnatural Maths</strong>, Ben Green: <a href="https://www.lrb.co.uk/blog/2026/december/unnatural-maths" rel="noopener" target="_blank">https://www.lrb.co.uk/blog/2026/december/unnatural-maths</a></p></li><li><p><strong>Oxford Mathematics in Conversation on AI</strong> — Ben Green and James Maynard, with Jan Obloj: <a href="https://www.youtube.com/watch?v=2GsuvsEg28o" rel="noopener" target="_blank">https://www.youtube.com/watch?v=2GsuvsEg28o</a></p></li><li><p><strong>Oxford Mathematics in Conversation on AI</strong> — Alison Etheridge and Ulrike Tillmann, with Jan Obloj: <a href="https://www.youtube.com/watch?v=uD1N_ypf4hg" rel="noopener" target="_blank">https://www.youtube.com/watch?v=uD1N_ypf4hg</a></p></li><li><p><strong>How A.I. Is Transforming Mathematics | Interview With Terence Tao</strong>: <a href="https://www.youtube.com/watch?v=sVEcpLAVykg&amp;t=1480s" rel="noopener" target="_blank">https://www.youtube.com/watch?v=sVEcpLAVykg&amp;t=1480s</a></p></li></ol><p>On another note, I plan to write a post about a piece of mathematics that I recently came to understand through discussions with my former PhD student Daniel Tolosa. It concerns an interesting family of polytopes that we encountered in the context of combinatorial topology and homological algebra. Here is the preprint:</p><p><a href="https://arxiv.org/abs/2611.38351" rel="noopener" target="_blank">https://arxiv.org/abs/2611.38351</a></p><p>We also thought carefully about describing the creative process that led us to understand this and wrote a section that may be of interest to the readers of this blog. I am pasting it below.</p><h2 style="text-align:center;font:inherit;font-weight:bold;color:var(--ink);letter-spacing:normal;text-transform:none;margin:3rem 0 1.4rem">Creative process, AI usage, and acknowledgements</h2><p>The family of Goodwillie polytopes was discovered during DT's PhD thesis work, which constructed a model for the <em>S</em><sup>1</sup>-equivariant homology of the free loop space of a (possibly non-simply connected) topological space in terms of its coalgebra of singular chains; the core of this work appears in \cite{rivera_cyclic_2024}. The properties of Goodwillie polytopes studied in the present article are not used in achieving the main goal of that previous work. Rather, our interest in the combinatorics and deeper meaning of these polytopes grew out of long, slow, AI-free, tangential discussions, together with sporadic interactions with combinatorialists, aimed at understanding Koszul duality in terms of pictures.</p><p>A few weeks after \cite{rivera_cyclic_2024} was posted, Frédéric Chapoton shared with us a SageMath implementation computing the face vector of the Goodwillie polytopes (and suggested a correction to the original formula for the coordinates of their vertices). These first computations suggested that the face vector of each Goodwillie polytope is palindromic. After analyzing some low dimensional examples, this led us to conjecture the self-duality proven in the present article. We thank F. Chapoton for the fruitful interactions that sparked our interest in the combinatorial structure of the Goodwillie polytopes.</p><p>Verifying the self-duality conjecture involved computational experiments. For this, DT used ChatGPT 5.6 Sol on Codex to generate code for the necessary computations, experiments, and visualizations, some of which are available in the following interactive website: <a href="https://goodwillie-polytopes-visualizations.danieltolosa.workers.dev" rel="noopener" target="_blank">A hands-on guide to Goodwillie polytopes</a> \cite{tolosa_goodwillie_visualizations}. AI tools were also used to search the literature; in particular, they pointed to useful references on regular polytopal subdivisions, providing the right language to state a decomposition of Goodwillie polytopes into prisms. In all cases, the outputs of these tools were critically examined, digested, and discussed by the authors. All the writing was produced by the authors.</p><p>The context in which the in-person discussions, writing, and thinking behind this project took place also deserves comment, as it shaped the creative process in an important way. A significant part of this project was carried out in different cities in Colombia (Cali and Bogotá). DT gave a talk on these results at the <em>Second Colombian Geometry and Topology Meeting</em> (<a href="https://www.ecogyt.com" rel="noopener" target="_blank">ECOGyT</a>), held in Cali, Colombia, from August 3–14, 2026, of which MR was one of the organizers. On August 10, a major 7.4-magnitude earthquake struck Cali and other regions in the country. Somehow the organizers and participants decided to reconvene the event in a different format and location.</p><p>It was strange to hold mathematical discussions amid so much human suffering. And yet many of us witnessed how mathematical interaction and the pursuit of human understanding can offer grounding and direction in moments of need and confusion. We dedicate this work to the victims and survivors of that catastrophe.</p><p>The interactions of those days had a particular weight and pace that is hard to put into words, but that shaped the perspective of this work. In particular, we would like to thank Camilo Arias-Abad and Federico Ardila for stimulating questions and discussions during the event.</p><p>Two weeks after the earthquake, MR presented this work in a celebration of 70 years of the <em>Universidad Nacional de Colombia (UNAL)</em> Mathematics Department in Bogotá, in a talk accessible to a wide audience. Fruitful discussions with logicians, geometers, combinatorialists, and mathematical physicists followed. MR would like to thank the organizers of such a stimulating event and the <em>UNAL</em>, Bogotá for its excellent working conditions and hosting a sabbatical visit, during which most of this work was written and polished.</p><p>It is difficult to envision what shape and direction this project would have taken had the initial research in \cite{rivera_cyclic_2024} been conducted with the aid of AI tools and guided primarily by the goal of proving its main result, or without the sustained in-person mathematical discussions, talks, and seminars in Colombia that accompanied it. Much of the understanding and insight that eventually led to this work emerged from that earlier, exploratory phase. At the same time, AI tools proved useful in the later stages of the project, particularly for the computational tasks involved in testing and verifying our conjectures.</p><p>We include these reflections because we believe that the process through which mathematical understanding develops deserves some attention, beyond the mathematical results that eventually emerge from it.</p><p>Finally, MR acknowledges support by NSF Grant DMS 2405405 and by Shota Rustaveli National Science Foundation of Georgia (SRNSFG) [grant number FR-23-5538].</p></article></main></div></body></html>
