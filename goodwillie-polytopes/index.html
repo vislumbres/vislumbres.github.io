@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>A family of self-dual prismatic polytopes — Vislumbres</title>
+<meta name="description" content="A family of self-dual prismatic polytopes, by Manuel Rivera and Daniel Tolosa."/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Vislumbres"/>
+<meta property="og:title" content="A family of self-dual prismatic polytopes"/>
+<meta property="og:description" content="A family of self-dual prismatic polytopes, by Manuel Rivera and Daniel Tolosa."/>
+<meta name="theme-color" content="#fbfaf7"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='34' fill='%23d3261d'/%3E%3C/svg%3E" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--paper:#fbfaf7;--ink:#161616;--mid:#6b665e;--line:#d9d4c9;--red:#d3261d;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#141312;--ink:#ece8df;--mid:#a6a095;--line:#35322d;--red:#ff6f60}}
+:root[data-theme="dark"]{--paper:#141312;--ink:#ece8df;--mid:#a6a095;--line:#35322d;--red:#ff6f60}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.22rem/1.72 Newsreader,"Iowan Old Style",Georgia,serif;-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.skip-link{position:absolute;left:-9999px;top:1rem;z-index:10;background:var(--paper);color:var(--ink);padding:.5rem .8rem}
+.skip-link:focus{left:1rem}
+.wrap{max-width:74rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.mast{display:flex;flex-direction:column;align-items:center;gap:1.1rem;padding:2.6rem 0 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 20%,var(--line))}
+.brand{font:400 clamp(1.9rem,7.5vw,3.5rem)/1 "Libre Caslon Display",Georgia,serif;letter-spacing:.16em;text-indent:.16em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.mast nav{padding-bottom:1.1rem}
+.mast nav a{font:600 .74rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.24em;text-indent:.24em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.mast nav a:hover,.post .byline a:hover{color:var(--red)}
+.post{max-width:44rem;margin:0 auto}
+.post .date{font:600 .72rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);text-align:center;margin:3rem 0 1.2rem}
+.post>h1:first-child{margin-top:3rem}
+.post h1{font:400 clamp(1.8rem,4.8vw,2.6rem)/1.15 "Libre Caslon Display",Georgia,serif;text-wrap:balance;text-align:center;letter-spacing:-.01em;margin:0 0 1.1rem}
+.post .byline{font:600 .78rem/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-align:center;margin:0 0 3rem}
+.post .byline a{color:var(--ink);text-decoration:none}
+.post .byline a:hover{color:var(--red)}
+.post .byline .au{display:block;margin-bottom:.65rem}
+.post .byline .aff{display:block;text-transform:none;letter-spacing:.03em;font-weight:400;font-size:.92rem;color:var(--mid);margin-top:.12rem}
+.post p{margin:0 0 1.3rem}
+.post h2{font:600 .74rem/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin:4rem 0 1.2rem}
+.post ol{padding-left:1.6rem}
+.post li{padding-left:.25rem;margin-bottom:.7rem}
+.visualization-placeholder{margin:2.4rem 0;padding:1.15rem 1rem;border:1px dashed var(--line);border-radius:2px;text-align:center;color:var(--mid);font-size:1rem;font-style:italic;background:color-mix(in srgb,var(--ink) 2%,var(--paper))}
+.visualization-placeholder p{margin:0}
+.math-display{overflow-x:auto;overflow-y:hidden;padding:.25rem 0;margin:1.2rem 0}
+.math-display mjx-container[jax="CHTML"][display="true"]{margin:1em 0!important;max-width:100%;overflow-x:auto;overflow-y:hidden}
+mjx-container{color:var(--ink)}
+@media (max-width:40rem){.mast{padding-top:1.8rem}.post .date{margin-top:2.3rem}.post h2{margin-top:3.2rem}}
+</style>
+<link rel="stylesheet" href="figures/plates.css"/>
+<script>
+  if (new URLSearchParams(location.search).get("figures") === "legacy") {
+    document.documentElement.dataset.figureStyle = "legacy";
+  }
+</script>
+<script>
+window.MathJax = {
+  tex: {inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']], tags: 'ams'},
+  chtml: {scale: 1},
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre','code']}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="wrap">
+<header class="mast">
+  <a class="brand" href="https://vislumbres.github.io/">Vislumbres</a>
+  <nav aria-label="Main navigation"><a href="https://vislumbres.github.io/#/about">About</a></nav>
+</header>
+<main id="main-content">
+<article class="post" id="post-a-family-of-self-dual-prismatic-polytopes">
+<p class="date"><time datetime="2026-12-08">8 December 2026</time></p>
+<h1>A family of self-dual prismatic polytopes</h1>
+<p class="byline">
+  <span class="au"><a href="https://riveramanuel.com" target="_blank" rel="noopener">Manuel Rivera</a><span class="aff">Purdue University</span></span>
+  <span class="au"><a href="https://danieltolosa.com" target="_blank" rel="noopener">Daniel Tolosa</a><span class="aff">Arizona State University</span></span>
+</p>
+
+<h2>Polytopes</h2>
+<p>Convex polytopes have fascinated human beings for thousands of years, for at least two reasons:</p>
+<ol>
+<li>They have both <em>geometric</em> and <em>combinatorial</em> incarnations, which appear throughout nature, mathematics, science, architecture, and art, and encode tensions between form, symmetry, number, and space.</li>
+<li>Although they are natural and easy to define, as convex hulls of finitely many points in Euclidean space, classifying them by their properties can be remarkably hard.</li>
+</ol>
+<p>A natural starting point is to study the polytopes with the highest degree of symmetry. This is what Theaetetus and Euclid did more than 2,300 years ago, when it was established that there are exactly five convex regular polyhedra (three-dimensional polytopes), known as the <em>Platonic solids</em>.</p>
+
+<figure class="geometry-plate" id="platonic-solids">
+  <ul class="solids-gallery" aria-label="Five Platonic solids and their ordered pairs">
+    <li><img src="figures/tetrahedron.svg" alt="" width="200" height="200"/>Tetrahedron <small>(<i>p</i>, <i>q</i>) = (3, 3)</small></li>
+    <li><img src="figures/cube.svg" alt="" width="200" height="200"/>Cube <small>(4, 3)</small></li>
+    <li><img src="figures/octahedron.svg" alt="" width="200" height="200"/>Octahedron <small>(3, 4)</small></li>
+    <li><img src="figures/dodecahedron.svg" alt="" width="200" height="200"/>Dodecahedron <small>(5, 3)</small></li>
+    <li><img src="figures/icosahedron.svg" alt="" width="200" height="200"/>Icosahedron <small>(3, 5)</small></li>
+  </ul>
+</figure>
+
+<p>A convex polyhedron is called <em>regular</em> if all its faces are congruent regular polygons and the same number of faces meet at every vertex. Euclid gave a <em>geometric</em> argument to explain why the Platonic solids are the only ones. The two key ideas are that each interior angle of a regular polygon with \(p\) sides measures \(\frac{p-2}{p}\times 180^\circ\), and that the face angles meeting at a vertex of a convex polyhedron must add up to strictly less than \(360^\circ\). So if a regular convex polyhedron is built by gluing regular polygons with \(p\) sides, with \(q\) of them meeting at every vertex, then</p>
+<div class="math-display">\[
+q \cdot \frac{p-2}{p}\cdot 180^\circ < 360^\circ,
+\]</div>
+<p>which implies</p>
+<div class="math-display">\[
+\frac{1}{p}+\frac{1}{q}>\frac{1}{2}.
+\tag{1}
+\]</div>
+<p>Since \(p,q\ge 3\), only five pairs \((p,q)\) satisfy this inequality, and each of them is realized by exactly one of the Platonic solids.</p>
+
+<p>In the 18th century, Euler's work opened the way to a <em>combinatorial</em> reinterpretation of this argument. It rests on the fundamental observation that if a convex polyhedron has \(V\) vertices, \(E\) edges, and \(F\) faces, then</p>
+<div class="math-display">\[
+V-E+F=2.
+\]</div>
+<p>For a regular convex polyhedron, counting edge--face and edge--vertex incidences gives \(pF=2E\) and \(qV=2E\). Substituting into Euler's relation gives \(E\left(\frac{1}{p}+\frac{1}{q}-\frac{1}{2}\right)=1\), which again leads to (1).</p>
+
+<p>Of course, convex polyhedra continued to fascinate people between the time of the early Greeks and that of Euler. They appear in the writings of Pappus of Alexandria (c. 320 CE) and in the Islamic mathematical tradition of the 9th to 13th centuries, and they feature prominently in the art and science of the Renaissance. Kepler (1571–1630) studied them in his work on symmetry, and Descartes (1596–1650) wrote on their geometry.</p>
+
+<p>For three-dimensional polytopes, regularity is equivalent to requiring that the symmetry group of the polyhedron acts transitively on its <em>flags</em>, where a flag is a vertex--edge--face triple in which each element is incident to the next. This notion generalizes naturally to define regular polytopes in higher dimensions, and it was with the work of Schläfli (1814–1895) that their study took off. Recall that if a convex polytope \(P\) is the convex hull of points \(v_1,\ldots,v_m\) in some Euclidean space \(\mathbb{R}^d\), then the <em>dimension</em> of \(P\) is the dimension of the smallest affine subspace of \(\mathbb{R}^d\) containing all of them.</p>
+
+<p>Schläfli showed that there are exactly six regular convex polytopes in dimension four, and exactly three in every dimension above four: the <em>simplex</em>, the <em>cube</em>, and the <em>cross-polytope</em>. From this point of view, the two additional Platonic solids in dimension three and the three additional regular convex polytopes in dimension four are low-dimensional exceptions.</p>
+
+<p>In the 20th and 21st centuries, the study of convex polytopes has grown into a central research area of modern mathematics, with deep connections to combinatorics, algebra, geometry, topology, number theory, and mathematical physics, as well as to optimization and computer science.</p>
+<p>Here is an amazing online resource with visualizations of many polyhedra: <a href="https://www.georgehart.com/virtual-polyhedra/vp.html" target="_blank" rel="noopener">The Encyclopedia of Polyhedra</a>.</p>
+
+<h2>Polar duality</h2>
+<p>Another concept intimately related to symmetry is <em>duality</em>. For convex polytopes, duality can be studied from both geometric and combinatorial perspectives.</p>
+<p>If \(P \subset \mathbb{R}^d\) is a \(d\)-dimensional convex polytope containing the origin in its interior, its <em>polar dual</em> is the set</p>
+<div class="math-display">\[
+P^*= \{ y \in \mathbb{R}^d : \langle x,y\rangle \leq 1 \text{ for all } x \in P\},
+\]</div>
+<p>where \(\langle x,y\rangle= x_1y_1+ \cdots+x_dy_d\) is the dot product of the vectors \(x\) and \(y\). To understand the geometric meaning of this definition, it is useful to fix a nonzero vector \(x \in \mathbb{R}^d\) and think about the hyperplane \(H(x)=\{y \in \mathbb{R}^d : \langle x,y\rangle = 1\}\) and the half-space \(H^{\leq}(x)=\{y \in \mathbb{R}^d : \langle x,y\rangle \leq 1\}\). Recall that \(\langle x,y\rangle = |x||y|\cos\theta\), where \(\theta\) is the angle between \(x\) and \(y\). So \(\langle x,y\rangle = 1\) means that \(|y|\cos\theta\), the scalar projection of \(y\) in the direction of \(x\), equals \(\frac{1}{|x|}\).</p>
+
+<figure class="geometry-plate" id="polar-half-plane">
+  <div class="drawing-field"><img class="plane-drawing" src="figures/half-plane.svg" width="360" height="244" alt="The vector x points diagonally from the origin and crosses the boundary line at a right angle. A bracket marks the distance from the origin to the crossing."/></div>
+</figure>
+
+<p>One can verify that \(P^*\) is again a convex polytope in \(\mathbb{R}^d\). For example, if \(P\) is the square \([-1,1] \times [-1,1]\), then \(P^*\) is also a square: the diamond with vertices \((1,0)\), \((-1,0)\), \((0,1)\), and \((0,-1)\).</p>
+<p>A good exercise is to draw the polar dual of your favorite convex polygon containing the origin in its interior, and to understand why the result is again a polygon with the same number of sides.</p>
+<p>More generally, if \(P\) is the \(d\)-dimensional cube \([-1,1]^d\), then \(P^*\) is the convex hull of the \(2d\) points obtained from \((\pm1,0,\ldots,0)\) by permuting coordinates. This is the <em>cross-polytope</em> mentioned above. In dimension three, it is the octahedron: the polar dual of the cube.</p>
+
+<figure class="geometry-plate" id="cube-and-octahedron">
+  <div class="drawing-field">
+    <!-- Generated polar drawing -->
+<svg class="polar-drawing" viewBox="-52 -37 304 274" role="group" aria-label="Octahedron inside a cube. Hover or focus a vertex for its coordinates." stroke-linejoin="round">
+<polyline points="22.85,160.31 78.24,114.44" stroke="#858b7d" stroke-width=".9" stroke-dasharray="3 2"/>
+<polyline points="78.24,114.44 78.24,14.00" stroke="#858b7d" stroke-width=".9" stroke-dasharray="3 2"/>
+<polyline points="78.24,114.44 177.15,140.13" stroke="#858b7d" stroke-width=".9" stroke-dasharray="3 2"/>
+<polygon points="50.54,87.16 72.30,122.94 100.00,49.78" fill="#b8d2bd" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="149.46,112.84 72.30,122.94 100.00,150.22" fill="#5c8574" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="100.00,49.78 72.30,122.94 149.46,112.84" fill="#a1bfab" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="149.46,112.84 127.70,77.06 100.00,49.78" fill="#739886" stroke="#244a40" stroke-width="1.45"/>
+<polyline points="22.85,160.31 22.85,59.87" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="22.85,160.31 121.76,186.00" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="22.85,59.87 78.24,14.00" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="22.85,59.87 121.76,85.56" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="78.24,14.00 177.15,39.69" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="121.76,186.00 121.76,85.56" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="121.76,186.00 177.15,140.13" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="121.76,85.56 177.15,39.69" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="177.15,140.13 177.15,39.69" stroke="#304a40" stroke-width="1.4"/>
+<g class="vertex" transform="translate(22.85 160.31)"
+                tabindex="0" role="img" aria-label="Cube vertex (−1, −1, −1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(−1, −1, −1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(22.85 59.87)"
+                tabindex="0" role="img" aria-label="Cube vertex (−1, −1, 1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(−1, −1, 1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(78.24 114.44)"
+                tabindex="0" role="img" aria-label="Cube vertex (−1, 1, −1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(−1, 1, −1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(78.24 14.00)"
+                tabindex="0" role="img" aria-label="Cube vertex (−1, 1, 1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(−1, 1, 1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(121.76 186.00)"
+                tabindex="0" role="img" aria-label="Cube vertex (1, −1, −1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(1, −1, −1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(121.76 85.56)"
+                tabindex="0" role="img" aria-label="Cube vertex (1, −1, 1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(1, −1, 1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(177.15 140.13)"
+                tabindex="0" role="img" aria-label="Cube vertex (1, 1, −1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(1, 1, −1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(177.15 39.69)"
+                tabindex="0" role="img" aria-label="Cube vertex (1, 1, 1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(1, 1, 1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(50.54 87.16)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (−1, 0, 0)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(−1, 0, 0)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(149.46 112.84)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (1, 0, 0)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(1, 0, 0)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(72.30 122.94)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (0, −1, 0)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(0, −1, 0)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(127.70 77.06)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (0, 1, 0)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(0, 1, 0)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(100.00 150.22)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (0, 0, −1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(0, 0, −1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(100.00 49.78)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (0, 0, 1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(0, 0, 1)</text>
+              </g>
+            </g>
+</svg>
+    <!-- End generated polar drawing -->
+  </div>
+</figure>
+
+<p>Polar duality is an involution, in the sense that \((P^*)^*=P\), so we can say that the \(d\)-dimensional cube and the \(d\)-dimensional cross-polytope are polar dual to each other.</p>
+<p>What about the simplex? A \(d\)-<em>simplex</em> is the convex hull of \(d+1\) affinely independent points in Euclidean space. We can realize it as a regular polytope as follows. Let \(e_1,\ldots,e_{d+1}\) be the standard basis vectors in \(\mathbb R^{d+1}\), let \(\mathbf 1=(1,\ldots,1)\in\mathbb R^{d+1}\), and consider the \(d+1\) points</p>
+<div class="math-display">\[
+v_i=e_i-\frac{1}{d+1}\mathbf 1,
+\qquad 1\leq i\leq d+1.
+\]</div>
+<p>Denote by \(\Delta^d\) the convex hull of \(v_1,\ldots,v_{d+1}\). Then \(\Delta^d\) is a regular simplex of dimension \(d\), centered at the origin and lying in the hyperplane of vectors whose coordinates add up to zero. Taking the polar dual inside this hyperplane, one can check that \((\Delta^d)^*=-(d+1)\Delta^d\), namely \(\Delta^d\) rescaled by a factor of \(-(d+1)\). Setting \(Q^d= \sqrt{d+1}\, \Delta^d\), we then have \((Q^d)^*= -Q^d\). So \(Q^d\) is a realization of the \(d\)-simplex that is <em>self-polar</em>, meaning that its polar dual is its image under an orthogonal transformation.</p>
+
+<figure class="geometry-plate" id="triangle-and-polar">
+  <div class="drawing-field"><img class="triangle-drawing" src="figures/triangle-polar.svg" width="320" height="264" alt="Two equilateral triangles in the plane x + y + z = 0. Each solid-triangle vertex q is directly opposite the dashed polar vertex −q across the marked origin."/></div>
+  <div class="triangle-coordinates">
+    <math displaystyle="true"><msub><mi>q</mi><mn>1</mn></msub><mo>=</mo><mfrac><mn>1</mn><msqrt><mn>3</mn></msqrt></mfrac><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math>
+    <math displaystyle="true"><msub><mi>q</mi><mn>2</mn></msub><mo>=</mo><mfrac><mn>1</mn><msqrt><mn>3</mn></msqrt></mfrac><mrow><mo>(</mo><mo>−</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math>
+    <math displaystyle="true"><msub><mi>q</mi><mn>3</mn></msub><mo>=</mo><mfrac><mn>1</mn><msqrt><mn>3</mn></msqrt></mfrac><mrow><mo>(</mo><mo>−</mo><mn>1</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math>
+  </div>
+</figure>
+
+<h2>Combinatorial duality</h2>
+<p>Polytopes can also be regarded as combinatorial objects, by remembering only the incidence relations between their faces. A <em>face</em> of a convex polytope \(P\) is the intersection of \(P\) with a closed half-space whose boundary does not meet the interior of \(P\). Thus the faces of \(P\) are its vertices, edges, and so on up to its facets, together with the empty face and \(P\) itself. The combinatorial type of \(P\) is encoded by its <em>face lattice</em> \(\mathcal{F}(P)\): the set of faces of \(P\) partially ordered by inclusion. The dimension of a face makes \(\mathcal{F}(P)\) into a graded poset. Two convex polytopes are <em>combinatorially equivalent</em> if their face lattices are isomorphic as graded posets.</p>
+
+<figure data-pyramid="triangular-prism" id="pyramid-lattice" class="geometry-plate" aria-label="Triangular prism and its face lattice">
+  <div class="pyramid-views">
+    <svg class="pyramid-model" viewBox="0 0 210 224" role="group" aria-label="Rotatable triangular prism"></svg>
+    <svg class="pyramid-diagram" viewBox="0 0 392 224" role="group" aria-label="Hasse diagram of the triangular prism. Focus a node to see the face and its immediate inclusions."></svg>
+  </div>
+  <div class="pyramid-key" aria-live="polite"><strong data-role="face"></strong><span class="prism-neighbors"></span></div>
+  <div class="pyramid-help">Hover over the prism or a node to follow its connections. Click or tap to hold a face. Drag the prism to turn it. <button type="button">Reset</button></div>
+</figure>
+<script src="figures/josehedron-data.js" defer></script>
+<script src="figures/pyramid-lattice.js" defer></script>
+
+<p>There is also a combinatorial version of self-polarity: a polytope \(P\) is <em>(combinatorially) self-dual</em> if \(\mathcal{F}(P)\) is isomorphic to the poset \(\mathcal{F}(P)^{\operatorname{op}}\) obtained by reversing all inclusions.</p>
+<p>If \(P\) contains the origin in its interior, then \(\mathcal{F}(P^*)\cong \mathcal{F}(P)^{\operatorname{op}}\). It follows that every self-polar polytope is self-dual, although a self-dual polytope need not be self-polar as it is given. Can every self-dual polytope at least be <em>realized</em> as a self-polar one? In dimension three the answer is yes, thanks to the Koebe--Andreev--Thurston circle packing theorem, see Theorem 4.6 in <a href="https://arxiv.org/abs/1902.00784" target="_blank" rel="noopener">Alathea Jensen, <em>Self-polar polytopes</em></a>.
+
+
+
+ In higher dimensions the question seems to be more subtle (we do not know the answer).</p>
+<p>Self-duality can be regarded as a kind of combinatorial symmetry. It is somewhat reminiscent of Poincaré duality of manifolds. One could try to classify self-dual polytopes according to their combinatorial properties. All polygons are self-dual. A <em>pyramid</em> over a polygon is the three-dimensional polytope obtained by placing the polygon in \(\mathbb R^3\) and taking its convex hull with a point outside the plane containing it. Every pyramid over a polygon is self-dual. We may also consider the <em>elongated pyramid</em> over a polygon \(P\): the union of the prism \(P \times [0,1]\) with a pyramid over its top face \(P \times \{1\}\). Elongated pyramids over polygons are self-dual too.</p>
+
+<figure id="pyramid-comparison" class="geometry-plate" aria-label="Square pyramids and their face lattices">
+<section data-pyramid="square" aria-label="Square pyramid"><h3>Square pyramid</h3>
+<div class="pyramid-views">
+    <svg class="pyramid-model" viewBox="0 0 210 224" role="group" aria-label="Rotatable square pyramid"></svg>
+    <svg class="pyramid-diagram" viewBox="0 0 392 224" role="group" aria-label="Hasse diagram. Focus a node to highlight its face and dual."></svg>
+  </div>
+  <div class="pyramid-key"><span data-role="face">Selected face</span><span data-role="dual">Dual face</span></div>
+  <div class="pyramid-help">Hover to explore. Click or tap to hold a pair. Drag the pyramid to turn it. <button type="button">Reset</button></div>
+</section>
+<section data-pyramid="elongated-square" aria-label="Elongated square pyramid"><h3>Elongated square pyramid</h3>
+<div class="pyramid-views">
+    <svg class="pyramid-model" viewBox="0 0 210 224" role="group" aria-label="Rotatable elongated square pyramid"></svg>
+    <svg class="pyramid-diagram" viewBox="0 0 392 224" role="group" aria-label="Hasse diagram. Focus a node to highlight its face and dual."></svg>
+  </div>
+  <div class="pyramid-key"><span data-role="face">Selected face</span><span data-role="dual">Dual face</span></div>
+  <div class="pyramid-help">Hover to explore. Click or tap to hold a pair. Drag the pyramid to turn it. <button type="button">Reset</button></div>
+</section>
+</figure>
+
+<p>There are infinitely many combinatorially distinct self-dual convex polyhedra, and all of them are classified through six possible constructions in <a href="https://www.sciencedirect.com/science/article/pii/0095895692900656" target="_blank" rel="noopener">Dan Archdeacon and R. Bruce Richter, <em>The construction and classification of self-dual spherical polyhedra</em>, J. Combin. Theory Ser. B 54.1 (1992), pp. 37–63</a>.</p>
+<p>An interesting example of a convex polyhedron, called the <em>Josehedron</em>, was recently described by architect Mathias Bernhard in <a href="https://arxiv.org/abs/2604.07160" target="_blank" rel="noopener"><em>The Josehedron: a space-filling plesiohedron based on the Fischer–Koch S triply periodic minimal surface</em></a>. The main property studied in this article is that the Josehedron fills space, but it also turns out to be self-dual!</p>
+
+<figure id="josehedron" data-pyramid="josehedron" class="geometry-plate" aria-label="Josehedron and its face lattice">
+  <div class="pyramid-views">
+    <svg class="pyramid-model" viewBox="0 0 210 224" role="group" tabindex="0" aria-label="Rotatable Josehedron. Double-click, double-tap, or press Enter to see its space tiling."></svg>
+    <svg class="pyramid-diagram" viewBox="0 0 392 224" role="group" aria-label="Josehedron Hasse diagram. Focus a node to explore its dual."></svg>
+  </div>
+  <div class="pyramid-key"><span data-role="face">Selected face</span><span data-role="dual">Dual face</span></div>
+  <div class="pyramid-help">Hover to explore. Click or tap to hold a pair. Drag the Josehedron to turn it. Double click on it for a space-filling surprise. <button type="button">Reset</button></div>
+</figure>
+<dialog id="josehedron-tiling" aria-label="Josehedra filling space">
+  <canvas aria-label="Congruent Josehedra assemble face to face in a periodic three-dimensional tiling."></canvas>
+  <button type="button" aria-label="Close the tiling and return to the essay">Close ×</button>
+</dialog>
+<script src="figures/josehedron-tiling.js" defer></script>
+
+<p>The pyramid and elongated pyramid constructions can be generalized to produce self-dual polytopes in higher dimensions. Given two convex polytopes \(P\) and \(Q\), their <em>join</em> \(P \star Q\) is defined by placing \(P\) and \(Q\) in skew affine subspaces and taking the convex hull. The resulting polytope has dimension \(\dim(P)+ \dim(Q) + 1\). If \(Q\) is a point \(q\), then \(P \star q\) is the <em>pyramid</em> over \(P\). If \(P\) and \(Q\) are self-dual, then so is \(P \star Q\). The <em>elongated pyramid</em> over \(P\) is the \((\dim(P)+1)\)-dimensional polytope given by the union of \(P \times [0,1]\) and a (sufficiently flat) pyramid over \(P \times \{1\}\). If \(P\) is self-dual, so is the elongated pyramid over \(P\). These are the “cheap” ways of obtaining self-dual polytopes out of old.</p>
+<p>Beyond these constructions, higher-dimensional self-dual polytopes are few and far between, whether as families or even as individual examples (a beautiful one is the \(24\)-cell, among Schläfli's exceptional regular polytopes). If one restricts the combinatorics of the polytopes further, self-duality is even harder to encounter. For instance, for \(d \geq 3\) we have the following statements:</p>
+<ol>
+<li>Up to combinatorial equivalence, the only self-dual simplicial \(d\)-polytope (one whose facets are all simplices) is the \(d\)-simplex.</li>
+<li>There are no self-dual cubical \(d\)-polytopes (polytopes whose facets are all cubes).</li>
+</ol>
+<p>The first statement follows by noting that any self-dual simplicial polytope of dimension \(d\) must also be <em>simple</em>, i.e., every vertex is contained in exactly \(d\) facets. The only polytope of dimension at least three that is both simple and simplicial is the simplex. The second statement is a little more subtle, and we leave it as an exercise: it can be reduced to showing that no cubical \(d\)-polytope can have all of its <em>vertex figures</em> (the polytope one obtains by chopping off a vertex with a hyperplane sufficiently close to it) equivalent to cross-polytopes.</p>
+
+<h2>Goodwillie polytopes</h2>
+<p>We recently arrived at a family \(G_0, G_1, G_2, G_3,\ldots\) of convex polytopes such that each \(G_n\) is self-dual and of dimension \(n\). Moreover, for \(n \geq 1\), each \(G_n\) is <em>prismatic</em>: every facet is combinatorially equivalent to \(\Delta^k \times I^l\), for some non-negative integers \(k\) and \(l\) with \(k+l=n-1\), which may vary from facet to facet. Furthermore, for \(n \geq 3\), \(G_n\) is <em>neither</em> a join of two polytopes <em>nor</em> an elongated pyramid.</p>
+<p>Here is the definition. The polytopes \(G_0\), \(G_1\), and \(G_2\) are the point, the interval \([0,1]\), and the pentagon in \(\mathbb R^2\) with vertices \((0,0)\), \((0,1)\), \((1,0)\), \((1,1)\), and \((\frac{1}{2},-1)\), respectively.</p>
+<p>Now suppose \(n \geq 3\). For \(r\in \{2,\ldots,n\}\) and \(B\subseteq \{2,\ldots,n\}\setminus\{r\}\), let \(u_{r,B}\) be the point in \(\mathbb R^n\) whose coordinates are given by</p>
+<div class="math-display">\[
+(u_{r,B})_1=\frac{r-1}{n},
+\qquad
+(u_{r,B})_r=-1,
+\]</div>
+<p>and</p>
+<div class="math-display">\[
+(u_{r,B})_i=
+\begin{cases}
+1-\frac{1}{n},& i\in B,\\
+\frac{1}{n},& i\notin B,
+\end{cases}
+\quad i\in \{2,\ldots,n\}\setminus\{r\}.
+\]</div>
+<p>Define</p>
+<div class="math-display">\[
+G_n = \operatorname{conv}\left(I^n \cup
+\left\{u_{r,B}:r\in \{2,\ldots,n\},\
+B\subseteq \{2,\ldots,n\}\setminus\{r\}\right\}\right),
+\]</div>
+<p>where \(\operatorname{conv}\) denotes the convex hull and \(I^n=[0,1]^n\) is the \(n\)-dimensional cube.</p>
+
+<figure id="g3-self-duality" data-goodwillie="3" class="geometry-plate gw-explorer">
+  <h3>G₃ and its self-duality</h3>
+  <div class="gw-views"><div class="gw-models"></div><svg class="gw-hasse" role="group" aria-label="Face lattice of G₃"></svg></div>
+  <div class="gw-key"><span>Selected face</span><span>Dual face</span></div>
+  <div class="gw-help">Hover to explore. Click or tap to hold a pair. Drag the solid to turn it. <button type="button">Reset</button></div>
+</figure>
+<figure id="g4-facet-lattice" data-goodwillie="4" class="geometry-plate gw-explorer">
+  <h3>The 28 facets of G₄</h3>
+  <div class="gw-views"><div class="gw-models"></div><svg class="gw-hasse" role="group" aria-label="Full face lattice of G₄"></svg></div>
+  <div class="gw-key"><span>Selected face</span><span>Dual face</span></div>
+  <div class="gw-help">Point to a facet to find its dual vertex. Point to a diagram node to see the face in every facet that contains it. Click or tap to hold a pair. <button type="button">Reset</button></div>
+</figure>
+<script src="figures/goodwillie-data.js" defer></script>
+<script src="figures/goodwillie-explorers.js" defer></script>
+
+<p>Note that \(G_3\) has \(12\) vertices, \(22\) edges, \(4\) triangular facets and \(8\) quadrilateral facets exactly like the Josehedron! However, they are not combinatorially equivalent. Try classifying all self-dual convex polyhedra with triangular and quadrilateral facets!</p>
+<p>The key to understanding the combinatorial properties of \(G_n\) is to decompose it into prisms. More precisely, the combinatorial type of \(G_n\) (for \(n \geq 1\)) may be obtained by appropriately gluing together the prisms</p>
+<div class="math-display">\[
+\left\{\Delta^{|S|+1} \times I^{n-|S|-1}\right\}_{S \subseteq \{2,\ldots,n\}}.
+\]</div>
+
+<figure class="geometry-plate" id="prismatic-decomposition" aria-label="Prismatic decomposition of G₃">
+  <div class="drawing-field">
+    <!-- Begin generated G3 cells -->
+<svg viewBox="-137.274 -118.630 243.451 245.411" stroke-linejoin="round" role="img" aria-label="A coral cube, gold and blue triangular prisms, and a green tetrahedron form G₃.">
+<g data-dx="-27.708" data-dy="23.239" fill="#3d785f">
+<polygon points="0.000,0.000 -46.647,11.054 10.107,94.985"/>
+<polygon points="0.000,0.000 -46.647,11.054 10.107,94.985" fill="white" fill-opacity="0.132" stroke="#293b34" stroke-width="1.2"/>
+<polygon points="0.000,0.000 -46.647,11.054 -108.066,-29.019"/>
+<polygon points="0.000,0.000 -46.647,11.054 -108.066,-29.019" fill="white" fill-opacity="0.249" stroke="#293b34" stroke-width="1.2"/>
+<polygon points="-46.647,11.054 10.107,94.985 -108.066,-29.019"/>
+<polygon points="-46.647,11.054 10.107,94.985 -108.066,-29.019" fill="white" fill-opacity="0.098" stroke="#293b34" stroke-width="1.2"/>
+</g>
+<g data-dx="-27.708" data-dy="-28.063" fill="#4c7e9e">
+<polygon points="0.000,-89.067 0.000,0.000 -46.647,11.054 -46.647,-78.013"/>
+<polygon points="0.000,-89.067 0.000,0.000 -46.647,11.054 -46.647,-78.013" fill="white" fill-opacity="0.083" stroke="#293b34" stroke-width="1.2"/>
+<polygon points="-46.647,-78.013 -46.647,11.054 -108.066,-29.019 -108.066,-58.708"/>
+<polygon points="-46.647,-78.013 -46.647,11.054 -108.066,-29.019 -108.066,-58.708" fill="white" fill-opacity="0.202" stroke="#293b34" stroke-width="1.2"/>
+</g>
+<g data-dx="27.708" data-dy="28.063" fill="#d7a63e">
+<polygon points="76.968,6.699 30.321,17.754 35.763,97.218"/>
+<polygon points="76.968,6.699 30.321,17.754 35.763,97.218" fill="white" fill-opacity="0.038" stroke="#293b34" stroke-width="1.2"/>
+<polygon points="76.968,6.699 0.000,0.000 -46.647,11.054 30.321,17.754"/>
+<polygon points="76.968,6.699 0.000,0.000 -46.647,11.054 30.321,17.754" fill="white" fill-opacity="0.268" stroke="#293b34" stroke-width="1.2"/>
+<polygon points="30.321,17.754 -46.647,11.054 10.107,94.985 35.763,97.218"/>
+<polygon points="30.321,17.754 -46.647,11.054 10.107,94.985 35.763,97.218" fill="white" fill-opacity="0.099" stroke="#293b34" stroke-width="1.2"/>
+</g>
+<g data-dx="27.708" data-dy="-23.239" fill="#d5694b">
+<polygon points="0.000,-89.067 76.968,-82.367 30.321,-71.313 -46.647,-78.013"/>
+<polygon points="0.000,-89.067 76.968,-82.367 30.321,-71.313 -46.647,-78.013" fill="white" fill-opacity="0.268" stroke="#293b34" stroke-width="1.2"/>
+<polygon points="76.968,-82.367 76.968,6.699 30.321,17.754 30.321,-71.313"/>
+<polygon points="76.968,-82.367 76.968,6.699 30.321,17.754 30.321,-71.313" fill="white" fill-opacity="0.083" stroke="#293b34" stroke-width="1.2"/>
+<polygon points="-46.647,-78.013 30.321,-71.313 30.321,17.754 -46.647,11.054"/>
+<polygon points="-46.647,-78.013 30.321,-71.313 30.321,17.754 -46.647,11.054" fill="white" fill-opacity="0.194" stroke="#293b34" stroke-width="1.2"/>
+</g>
+</svg>
+    <!-- End generated G3 cells -->
+  </div>
+  <div class="decomposition-slider">
+    <input type="range" min="0" max="100" step="1" value="0" aria-label="Separation of the four cells of G₃"/>
+  </div>
+</figure>
+<script src="figures/decomposition.js" defer></script>
+
+<p>The number \(f_d(G_n)\) of \(d\)-dimensional faces of \(G_n\) is given by the following explicit formula:</p>
+<div class="math-display">\[
+\begin{aligned}
+f_d(G_n)
+&=
+2^{n-1}\binom{n+1}{d+1}
+-2^{n-d-2}\binom{n-1}{d+1}\\
+&\qquad
+-2^{d-1}\binom{n-1}{d-1}.
+\end{aligned}
+\]</div>
+
+<p>What is most surprising about this family of polytopes is the context in which it was discovered. We arrived at these polytopes by studying homological resolutions of the “path algebra” of a simplicial complex, while constructing combinatorial models for spaces of paths and loops in algebraic topology. We named them <em>Goodwillie polytopes</em> because they were inspired by a model for the free loop space of a topological space in terms of the Hochschild homology of the chains on its based loop space, originally due to Tom Goodwillie. A good project is to try to understand the deeper meaning of their self-duality from the perspective of this combinatorial topology and homological algebra context. This is a discussion for a different blog post.</p>
+<p>If you have encountered other families of self-dual convex polytopes with restricted facet types in “nature”, let us know! We are also interested in classifying all families of self-dual prismatic polytopes.</p>
+<p>You can find more visualizations on the website <a href="https://goodwillie-polytopes-visualizations.danieltolosa.workers.dev/" target="_blank" rel="noopener">A hands-on guide to Goodwillie polytopes</a>.</p>
+<p>The details behind the combinatorial properties of Goodwillie polytopes mentioned above may be found in our pre-print <a href="https://arxiv.org/abs/2611.38351v1" target="_blank" rel="noopener"><em>Goodwillie polytopes: a family of self-dual prismatic polytopes</em></a>.</p>
+
+<p>The visualizations in this post were created by DT with the help of ChatGPT-6.2 Astra. MR converted the original LaTeX text to HTML with the help of Claude. As we noted in our preprint, our interest in the combinatorics of the Goodwillie polytopes grew out of slow, organic, AI-free discussions. These polytopes first appeared in the context of homological algebra, in an earlier paper, where understanding their combinatorial properties was not necessary to achieve our original goal of constructing a tractable algebraic chain model for the equivariant homology of the free loop space of a non-simply connected space with respect to the circle action given by rotation of loops. It was Frédéric Chapoton who first pointed out that the Goodwillie polytopes might be a source of interesting combinatorics with deeper meaning. It is hard to imagine that we would have taken an interest in this corner of polytopal combinatorics had the original research relied on AI tools, even though, as the visualizations above show, such tools can be useful.</p>
+
+</article>
+</main>
+</div>
+</body>
+</html>

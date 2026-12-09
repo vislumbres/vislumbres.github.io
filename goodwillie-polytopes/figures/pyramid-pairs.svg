@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 278" stroke-linecap="round">
+<style>
+    svg { --solid:#376854; --polar:#4e6884; --ink:#34443a }
+    @media (prefers-color-scheme: dark) {
+      svg { --solid:#9bc8aa; --polar:#a5bdda; --ink:#e5eadf }
+    }
+  </style>
+<polygon points="160.00,26.50 250.09,195.72 58.74,189.99" fill="var(--solid)" fill-opacity=".07"/>
+<path d="M58.74 189.99 L250.09 195.72" stroke="var(--solid)" stroke-width="2" opacity="1"/>
+<path d="M58.74 189.99 L171.17 143.78" stroke="var(--solid)" stroke-width="1.25" opacity="0.48"/>
+<path d="M58.74 189.99 L160.00 26.50" stroke="var(--solid)" stroke-width="2" opacity="1"/>
+<path d="M250.09 195.72 L171.17 143.78" stroke="var(--solid)" stroke-width="1.25" opacity="0.48"/>
+<path d="M250.09 195.72 L160.00 26.50" stroke="var(--solid)" stroke-width="2" opacity="1"/>
+<path d="M171.17 143.78 L160.00 26.50" stroke="var(--solid)" stroke-width="1.25" opacity="0.48"/>
+<circle cx="58.74" cy="189.99" r="2.5" fill="var(--solid)"/>
+<circle cx="250.09" cy="195.72" r="2.5" fill="var(--solid)"/>
+<circle cx="171.17" cy="143.78" r="2.5" fill="var(--solid)"/>
+<circle cx="160.00" cy="26.50" r="2.5" fill="var(--solid)"/>
+<path d="M261.26 88.01 L69.91 82.28" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M261.26 88.01 L148.83 134.22" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M261.26 88.01 L160.00 251.50" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M69.91 82.28 L148.83 134.22" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M69.91 82.28 L160.00 251.50" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M148.83 134.22 L160.00 251.50" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<circle cx="261.26" cy="88.01" r="2.5" fill="var(--polar)"/>
+<circle cx="69.91" cy="82.28" r="2.5" fill="var(--polar)"/>
+<circle cx="148.83" cy="134.22" r="2.5" fill="var(--polar)"/>
+<circle cx="160.00" cy="251.50" r="2.5" fill="var(--polar)"/>
+<circle cx="160" cy="139" r="2.2" fill="var(--ink)"/><text x="166" y="136" fill="var(--ink)" font-family="Georgia,serif" font-size="13">0</text>
+</svg>

@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-52 -37 304 274" stroke-linejoin="round">
+<style>@media (prefers-color-scheme:dark) {
+      [stroke="#244a40"] { stroke: #263e38 }
+      [stroke="#304a40"] { stroke: #c0c8bc }
+      [stroke="#858b7d"] { stroke: #858e82 }
+      .axis-label { fill: #c3d9e7 }
+      .outer-axis { stroke: #99b4c7 }
+    }</style>
+<polyline points="22.85,160.31 78.24,114.44" stroke="#858b7d" stroke-width=".9" stroke-dasharray="3 2"/>
+<polyline points="78.24,114.44 78.24,14.00" stroke="#858b7d" stroke-width=".9" stroke-dasharray="3 2"/>
+<polyline points="78.24,114.44 177.15,140.13" stroke="#858b7d" stroke-width=".9" stroke-dasharray="3 2"/>
+<polygon points="50.54,87.16 72.30,122.94 100.00,49.78" fill="#b8d2bd" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="149.46,112.84 72.30,122.94 100.00,150.22" fill="#5c8574" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="100.00,49.78 72.30,122.94 149.46,112.84" fill="#a1bfab" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="149.46,112.84 127.70,77.06 100.00,49.78" fill="#739886" stroke="#244a40" stroke-width="1.45"/>
+<polyline points="22.85,160.31 22.85,59.87" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="22.85,160.31 121.76,186.00" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="22.85,59.87 78.24,14.00" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="22.85,59.87 121.76,85.56" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="78.24,14.00 177.15,39.69" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="121.76,186.00 121.76,85.56" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="121.76,186.00 177.15,140.13" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="121.76,85.56 177.15,39.69" stroke="#304a40" stroke-width="1.4"/>
+<polyline points="177.15,140.13 177.15,39.69" stroke="#304a40" stroke-width="1.4"/>
+<style>
+      .vertex { cursor: crosshair; outline: none }
+      .coordinate { visibility: hidden; pointer-events: none }
+      .vertex:hover .coordinate, .vertex:focus-visible .coordinate { visibility: visible }
+    </style>
+<g class="vertex" transform="translate(22.85 160.31)"
+                tabindex="0" role="img" aria-label="Cube vertex (−1, −1, −1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(−1, −1, −1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(22.85 59.87)"
+                tabindex="0" role="img" aria-label="Cube vertex (−1, −1, 1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(−1, −1, 1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(78.24 114.44)"
+                tabindex="0" role="img" aria-label="Cube vertex (−1, 1, −1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(−1, 1, −1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(78.24 14.00)"
+                tabindex="0" role="img" aria-label="Cube vertex (−1, 1, 1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(−1, 1, 1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(121.76 186.00)"
+                tabindex="0" role="img" aria-label="Cube vertex (1, −1, −1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(1, −1, −1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(121.76 85.56)"
+                tabindex="0" role="img" aria-label="Cube vertex (1, −1, 1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(1, −1, 1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(177.15 140.13)"
+                tabindex="0" role="img" aria-label="Cube vertex (1, 1, −1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(1, 1, −1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(177.15 39.69)"
+                tabindex="0" role="img" aria-label="Cube vertex (1, 1, 1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(1, 1, 1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(50.54 87.16)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (−1, 0, 0)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(−1, 0, 0)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(149.46 112.84)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (1, 0, 0)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(1, 0, 0)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(72.30 122.94)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (0, −1, 0)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(0, −1, 0)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(127.70 77.06)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (0, 1, 0)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(0, 1, 0)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(100.00 150.22)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (0, 0, −1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(0, 0, −1)</text>
+              </g>
+            </g>
+<g class="vertex" transform="translate(100.00 49.78)"
+                tabindex="0" role="img" aria-label="Octahedron vertex (0, 0, 1)">
+              <circle r="7" fill="transparent"/>
+              <g class="coordinate">
+                <circle r="3" fill="#f8f6ed" stroke="#294b40" stroke-width="1.5"/>
+                <rect x="-39" y="-26" width="78" height="18" rx="3" fill="#253c34" stroke="#eceae0" stroke-width=".6"/>
+                <text text-anchor="middle" y="-13" fill="white" font-size="12" font-family="Georgia,serif">(0, 0, 1)</text>
+              </g>
+            </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linejoin="round">
+<style>@media (prefers-color-scheme:dark) {
+      [stroke="#244a40"] { stroke: #263e38 }
+      [stroke="#304a40"] { stroke: #c0c8bc }
+      [stroke="#858b7d"] { stroke: #858e82 }
+      .axis-label { fill: #c3d9e7 }
+      .outer-axis { stroke: #99b4c7 }
+    }</style>
+<polygon points="103.63,139.08 26.26,118.98 78.34,181.50" fill="#83a693" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="78.34,181.50 162.59,155.54 103.63,139.08" fill="#5c8574" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="26.26,118.98 78.34,54.38 37.41,44.46" fill="#b8d2bd" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="103.63,139.08 78.34,54.38 26.26,118.98" fill="#adcab4" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="121.66,18.50 37.41,44.46 78.34,54.38" fill="#b1cdb8" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="78.34,54.38 103.63,139.08 162.59,76.98" fill="#a1bfab" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="162.59,76.98 121.66,18.50 78.34,54.38" fill="#a3c1ad" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="162.59,76.98 103.63,139.08 162.59,155.54" fill="#6f9583" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="173.74,81.02 162.59,76.98 162.59,155.54" fill="#527d6d" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="121.66,18.50 162.59,76.98 173.74,81.02" fill="#739886" stroke="#244a40" stroke-width="1.45"/>
+</svg>

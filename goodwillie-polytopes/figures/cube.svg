@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linejoin="round">
+<style>@media (prefers-color-scheme:dark) {
+      [stroke="#244a40"] { stroke: #263e38 }
+      [stroke="#304a40"] { stroke: #c0c8bc }
+      [stroke="#858b7d"] { stroke: #858e82 }
+      .axis-label { fill: #c3d9e7 }
+      .outer-axis { stroke: #99b4c7 }
+    }</style>
+<polygon points="120.62,181.50 120.62,86.32 26.89,61.97 26.89,157.15" fill="#9bbaa6" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="120.62,86.32 173.11,42.85 79.38,18.50 26.89,61.97" fill="#aecbb5" stroke="#244a40" stroke-width="1.45"/>
+<polygon points="173.11,138.03 173.11,42.85 120.62,86.32 120.62,181.50" fill="#5f8877" stroke="#244a40" stroke-width="1.45"/>
+</svg>

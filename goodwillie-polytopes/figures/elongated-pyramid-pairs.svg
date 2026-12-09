@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 278" stroke-linecap="round">
+<style>
+    svg { --solid:#376854; --polar:#4e6884; --ink:#34443a }
+    @media (prefers-color-scheme: dark) {
+      svg { --solid:#9bc8aa; --polar:#a5bdda; --ink:#e5eadf }
+    }
+  </style>
+<polygon points="160.00,74.05 238.02,155.65 72.30,150.69" fill="var(--solid)" fill-opacity=".07"/>
+<polygon points="72.30,150.69 238.02,155.65 238.02,220.60 72.30,215.64" fill="var(--solid)" fill-opacity=".07"/>
+<path d="M72.30 215.64 L238.02 220.60" stroke="var(--solid)" stroke-width="2" opacity="1"/>
+<path d="M72.30 215.64 L169.67 175.61" stroke="var(--solid)" stroke-width="1.25" opacity="0.48"/>
+<path d="M72.30 215.64 L72.30 150.69" stroke="var(--solid)" stroke-width="2" opacity="1"/>
+<path d="M238.02 220.60 L169.67 175.61" stroke="var(--solid)" stroke-width="1.25" opacity="0.48"/>
+<path d="M238.02 220.60 L238.02 155.65" stroke="var(--solid)" stroke-width="2" opacity="1"/>
+<path d="M169.67 175.61 L169.67 110.67" stroke="var(--solid)" stroke-width="1.25" opacity="0.48"/>
+<path d="M72.30 150.69 L238.02 155.65" stroke="var(--solid)" stroke-width="2" opacity="1"/>
+<path d="M72.30 150.69 L169.67 110.67" stroke="var(--solid)" stroke-width="1.25" opacity="0.48"/>
+<path d="M72.30 150.69 L160.00 74.05" stroke="var(--solid)" stroke-width="2" opacity="1"/>
+<path d="M238.02 155.65 L169.67 110.67" stroke="var(--solid)" stroke-width="1.25" opacity="0.48"/>
+<path d="M238.02 155.65 L160.00 74.05" stroke="var(--solid)" stroke-width="2" opacity="1"/>
+<path d="M169.67 110.67 L160.00 74.05" stroke="var(--solid)" stroke-width="1.25" opacity="0.48"/>
+<circle cx="72.30" cy="215.64" r="2.5" fill="var(--solid)"/>
+<circle cx="238.02" cy="220.60" r="2.5" fill="var(--solid)"/>
+<circle cx="169.67" cy="175.61" r="2.5" fill="var(--solid)"/>
+<circle cx="72.30" cy="150.69" r="2.5" fill="var(--solid)"/>
+<circle cx="238.02" cy="155.65" r="2.5" fill="var(--solid)"/>
+<circle cx="169.67" cy="110.67" r="2.5" fill="var(--solid)"/>
+<circle cx="160.00" cy="74.05" r="2.5" fill="var(--solid)"/>
+<path d="M247.70 62.36 L81.98 57.40" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M247.70 62.36 L150.33 102.39" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M247.70 62.36 L247.70 127.31" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M81.98 57.40 L150.33 102.39" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M81.98 57.40 L81.98 122.35" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M150.33 102.39 L150.33 167.33" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M247.70 127.31 L81.98 122.35" stroke="var(--polar)" stroke-width="1.25" opacity="0.48" stroke-dasharray="5 4"/>
+<path d="M247.70 127.31 L150.33 167.33" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M247.70 127.31 L160.00 203.95" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M81.98 122.35 L150.33 167.33" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M81.98 122.35 L160.00 203.95" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<path d="M150.33 167.33 L160.00 203.95" stroke="var(--polar)" stroke-width="2" opacity="1" stroke-dasharray="5 4"/>
+<circle cx="247.70" cy="62.36" r="2.5" fill="var(--polar)"/>
+<circle cx="81.98" cy="57.40" r="2.5" fill="var(--polar)"/>
+<circle cx="150.33" cy="102.39" r="2.5" fill="var(--polar)"/>
+<circle cx="247.70" cy="127.31" r="2.5" fill="var(--polar)"/>
+<circle cx="81.98" cy="122.35" r="2.5" fill="var(--polar)"/>
+<circle cx="150.33" cy="167.33" r="2.5" fill="var(--polar)"/>
+<circle cx="160.00" cy="203.95" r="2.5" fill="var(--polar)"/>
+<circle cx="160" cy="139" r="2.2" fill="var(--ink)"/><text x="166" y="136" fill="var(--ink)" font-family="Georgia,serif" font-size="13">0</text>
+</svg>
