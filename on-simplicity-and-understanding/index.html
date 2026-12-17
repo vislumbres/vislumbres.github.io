@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>On simplicity and understanding | Vislumbres</title>
+<meta content="On simplicity and understanding, by Manuel Rivera." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="Vislumbres" property="og:site_name"/>
+<meta content="Vislumbres: “On simplicity and understanding”" property="og:title"/>
+<meta content="By Manuel Rivera" property="og:description"/>
+<meta content="https://vislumbres.github.io/on-simplicity-and-understanding/" property="og:url"/>
+<meta content="https://vislumbres.github.io/push.png" property="og:image"/>
+<meta content="A woman pushing a blue cart painted with a red question mark, in front of a city skyline." property="og:image:alt"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="Vislumbres: “On simplicity and understanding”" name="twitter:title"/>
+<meta content="https://vislumbres.github.io/push.png" name="twitter:image"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='34' fill='%23d3261d'/%3E%3C/svg%3E" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--paper:#fbfaf7;--ink:#161616;--mid:#6b665e;--line:#d9d4c9;--red:#d3261d;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#141312;--ink:#ece8df;--mid:#a6a095;--line:#35322d;--red:#ff6f60}}
+:root[data-theme="dark"]{--paper:#141312;--ink:#ece8df;--mid:#a6a095;--line:#35322d;--red:#ff6f60}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.22rem/1.72 Newsreader,"Iowan Old Style",Georgia,serif;-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:74rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+/* masthead */
+.mast{display:flex;flex-direction:column;align-items:center;gap:1.1rem;padding:2.6rem 0 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 20%,var(--line))}
+.brand{font:400 clamp(1.9rem,7.5vw,3.5rem)/1 "Libre Caslon Display",Georgia,serif;letter-spacing:.16em;text-indent:.16em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.mast nav{padding-bottom:1.1rem}
+.mast nav a{font:600 .74rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.24em;text-indent:.24em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.mast nav a:hover{color:var(--red)}
+/* home */
+.index{list-style:none;margin:3.2rem auto 5rem;padding:0;text-align:center}
+.index li{display:flex;flex-direction:column;align-items:center;padding:1.5rem 0 3.5rem}
+.index li>div{max-width:46rem}
+.index time{font:600 .72rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin-bottom:1rem}
+.index h2{font:400 clamp(1.7rem,4.5vw,2.5rem)/1.15 "Libre Caslon Display",Georgia,serif;text-wrap:balance;margin:0 0 .8rem}
+.index h2 a{color:var(--ink);text-decoration:none}.index h2 a:hover{color:var(--red)}
+.index .author{font-style:italic;font-weight:400;font-size:1.15rem;color:var(--mid);margin:0}
+.index .author a{text-decoration:none}
+.index p{margin:0;color:var(--mid)}
+/* essay */
+.post{max-width:44rem;margin:0 auto}
+.post .date{font:600 .72rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);text-align:center;margin:3rem 0 1.2rem}
+.post>h1:first-child{margin-top:3rem}
+.post h1{font:400 clamp(1.8rem,4.8vw,2.6rem)/1.15 "Libre Caslon Display",Georgia,serif;text-wrap:balance;text-align:center;letter-spacing:-.01em;margin:0 0 1.1rem}
+.post .byline{font:600 .78rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-align:center;margin:0 0 3rem}
+.post .byline a{text-decoration:none}
+.post .byline .au{display:block;line-height:1.5;margin-bottom:1rem}.post .byline .au:last-child{margin-bottom:0}
+.post .byline .aff{display:block;text-transform:none;letter-spacing:.03em;font-weight:400;font-size:.92rem;color:var(--mid);margin-top:.3rem}
+.post p{margin:0 0 1.3rem}
+.epigraph{margin:0 1.5rem 3rem}
+.epigraph p{font-style:italic;font-size:1.08rem;line-height:1.6;margin:0 0 .9rem}
+.epigraph footer{font:600 .72rem/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mid)}
+.epigraph + p{font-size:1.55rem;line-height:1.38;margin:0 0 2rem}
+.quote{margin:2rem 0 2.2rem 2rem;font-size:1.08rem;line-height:1.65}
+.quote p{margin:0 0 .85rem}.quote p:last-child{margin:0}
+.red{color:var(--red)}
+.gallery{display:flex;gap:1rem;align-items:flex-start;width:min(100%,calc(var(--h) * var(--sum)));margin:2.6rem auto}
+.grp{margin:0;min-width:0}.imgs{display:flex;gap:.35rem;align-items:flex-start}
+.imgs img{width:100%;height:auto;min-width:0;display:block}
+figcaption{font:600 .7rem/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);margin-top:.7rem}
+figcaption a{color:var(--ink);text-decoration-color:var(--red)}
+sup.fn{font-size:.66em;line-height:0;margin-left:.06em}
+.ref{text-decoration:none;font-weight:600}
+.sn{display:none}
+@media (min-width:80rem){
+ .sn{display:block;float:right;clear:right;width:14.5rem;margin:.3rem -17rem 1rem 0;font-size:.84rem;line-height:1.45;color:var(--mid);overflow-wrap:anywhere}
+ .sn b{color:var(--red);margin-right:.3rem}
+}
+.post h2{font:600 .74rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin:4rem 0 1.2rem}
+.refs{font-size:.95rem;line-height:1.55;color:var(--mid);padding-left:1.6rem}
+.refs li{margin:0 0 .65rem;padding-left:.3rem;overflow-wrap:anywhere}
+.refs li::marker{color:var(--red)}
+.refs li:target,.refs li.flash{background:color-mix(in srgb,var(--red) 14%,transparent)}
+footer.site{color:var(--mid);font-size:.9rem;margin-top:4rem;padding:1.4rem 0 2.5rem}
+@media (max-width:40rem){.mast{padding-top:1.8rem}.epigraph{margin-left:.5rem;margin-right:.5rem}.quote{margin-left:1rem}}
+
+.viz{margin:2.2rem 0 2.6rem}
+.viz iframe{display:block;width:100%;height:1150px;border:0;background:transparent}
+</style>
+</head><body><div class="wrap"><header class="mast"><a class="brand" href="https://vislumbres.github.io/">Vislumbres</a><nav><a href="https://vislumbres.github.io/#/about">About</a></nav></header><main><article class="view post" data-title="On simplicity and understanding" id="post-on-simplicity-and-understanding"><p class="date">17 December 2026</p><h1>On simplicity and understanding</h1><p class="byline" style="line-height:1.8"><a href="https://www.riveramanuel.com" rel="noopener" target="_blank">Manuel Rivera</a><br/>Purdue University</p><p>I recently returned to the video recordings of a conference I attended about thirteen years ago, when I was a graduate student at the CUNY Graduate Center. The conference explored the notion of simplicity across mathematics, philosophy, science, and the arts. Among the speakers were mathematicians Misha Gromov, Dusa McDuff, Étienne Ghys, Dennis Sullivan, Andres Villaveces, and Hugh Woodin, alongside several philosophers and artists. The talks were intended for a broad academic audience and are publicly available on the <a href="https://www.youtube.com/@simplicityconference6807">conference's Youtube channel</a>.</p><p>Revisiting these talks, I found myself thinking about them in the context of today’s discussions about AI in mathematics. In particular, I would like to highlight Dennis Sullivan’s talk, “Simplicity Is the Point,” in which he argues that the ultimate goal of mathematical practice is understanding, and that understanding comes from identifying the simple, essential ideas that organize an entire theory. <a href="https://riveramanuel.com/wp-content/uploads/2026/12/simplicity-is-the-point.pdf" rel="noopener" target="_blank">Here</a> is a transcription of the talk (the audio quality of the recording is not particularly good), which appeared in the book <a href="https://link.springer.com/book/10.1007/978-3-319-53385-8" rel="noopener" target="_blank"><em>Simplicity: Ideals of Practice in Mathematics and the Arts</em></a>.</p><p>I especially like the example Sullivan gives at the very end of his talk. He illustrates how Pontryagin–Thom theory (a collection of deep constructions connecting differential topology and homotopy theory) can be distilled into a simple conceptual insight, one that makes it possible to reconstruct, communicate, and use the theory. Here is what he says:</p><blockquote class="quote"><p>“My second story is a personal story. It means a lot to me and it illustrates my abstract. I was an undergraduate at Rice University. In the first year we took Math 100, Physics 100, Chemistry 100—the big three. Those were hard courses, and you had to learn how to study, learn how to pass exams, learn the material. Then I went to graduate school. I kept the Rice method, I knew how to work, how to learn.</p><p>For my oral exams, I was reading a book by Milnor, called <em>Topology from the Differentiable Viewpoint</em>. I applied my Rice method. I read and understood the whole book. I can tell you everything about this book, because it’s all in my head, like a computer program: homotopy, cobordism, transversality, manifolds, mappings between spheres, all this sort of stuff. But the day before the exam, even though I knew the book backwards and forwards, its theorems and proofs, I decided to go back and look at it one more time. I went to the library, and I took the book out. While I was looking at it I saw this picture of a slinky, which I will try to explain.</p><p>Take a flat piece of paper, you can wrap it over the surface of a ball, tie it all together at the top, and you get a sphere. Okay? That’s clear. You can also do that in 3-space; you can take a volume of space, imagine you are outside of it, and wrap it all up the same way to form the 3-dimensional sphere. And the problem is to study all ways of taking this wrapped up 3-dimensional space and pushing it down around this wrapped up 2-dimensional space. This slinky picture tells you basically all the ways you can do this. If everybody is ready for it, I can sort of prove something now. Imagine a slinky made of some perfectly elastic and strong material, like mithril. It’s very long, and I extend it, twirl it around in 3-space into some kind of knot, and then bring its two ends back together. This fills up a part of the 3-dimensional space. Now I want to define a map from the three sphere down onto the two sphere. Here’s what I am going to do with the long knotted slinky loop. I cut it in one place and make a little mark on each side. Then I let the slinky collapse on itself the way they do. And since it’s mithril, when it comes together, this large knot comes to almost nothing, just a very thin cylinder. Then I push this coil down on to the 2-dimensional sphere, and I make sure the marks line up. Remember, the two marks came from the spot where I pulled the slinky loop apart. Everything inside the slinky tube goes along with it and gets pushed down its edge. Whereas I map all the points in three space outside of the slinky to the one point on the 2-sphere where that surface is tied together. Imagine a slinky made of some perfectly elastic and strong material, like mithril. It’s very long, and I extend it, twirl it around in 3-space into some kind of knot, and then bring its two ends back together.</p><p>Okay, that’s a picture. It turns out that all the maps from the 3-sphere to the 2-sphere are essentially like that, except you might have several slinkies. But, from that picture, that one picture, you could operate on my brain and remove the memory of having read that entire book and understood it as a Rice undergraduate, and with just that picture (assuming I know the language of homotopy, manifolds, bordism, etc.), I can write out the whole book. I had this great feeling: that’s what it means to understand a piece of mathematics! I see this one picture, and the whole theory evolves from that picture. I studied the whole book up and down, and then I made this redundant step, like supersaturation. Of course, this picture is what the proof says, but they don’t say it like this, they go through it logically. But that’s the one simple point; if you understand that picture, you can explain it. So that’s the way I’d like to see a mathematical discussion, it might look very complicated, but there are central points like these.”</p></blockquote><p>Ultimately, mathematicians value understanding, not merely proof and correctness. And simplicity is intimately connected with understanding. This is rather different from producing thousands or millions of lines of Lean code certifying a mathematical claim before anyone understands it, or generating humanly readable but not necessarily humanly understandable mathematics through AI agents. Or even just sharing or posting something one does not understand. These are not, in themselves, the kinds of mathematical achievements we ultimately seek. More generally, a conception of mathematical progress based primarily on the accumulation of verified facts and results seems very much at odds with the mathematical pursuit of simplicity and understanding.</p><p>Then there is the noise that follows these announcements. The discussions (perhaps the technical term is <em>gossip</em>) in social media and news outlets surrounding these events are often wrong, confusing and pseudo-mathematical, and do little to communicate the actual substance of scientific and mathematical developments to a broader audience.</p><p>As a response, research mathematicians should place even greater emphasis on practicing mathematics slowly, carefully, thoroughly, and transparently (meaning being transparent about what they understand and what they still do not); seeking simplicity without sacrificing developing technical toolkits. We should also do a better job making mathematics more accessible, not only to other mathematicians and scientists, but also to society at large. This involves revamping our seminar and conference culture as well as initiatives like math circles for the general public. This is also important for keeping students and early-career mathematicians grounded and engaged in making meaningful contributions.</p><p>As I have written before on this blog, computers, coding, and LLMs can be powerful tools for understanding mathematics. Their most valuable uses for these purposes, however, may not always be the ones that best showcase the technological capabilities that the AI industry is so eager to promote. Here is a quick example: I used the free version of Claude to generate the following interactive visualization of the story Sullivan tells about maps from the 3-sphere to the 2-sphere. (I don’t currently have a paid subscription, and generating the visualization locked my account for several hours.)</p><figure class="viz"><iframe id="slinky" title="Interactive visualization of the slinky map from the 3-sphere to the 2-sphere" loading="lazy" scrolling="no" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;title&gt;The slinky map S³ → S²&lt;/title&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, viewport-fit=cover&quot;&gt;
+&lt;style&gt;
+:root{--bg:#fbfaf7;--fg:#161616;--mut:#6b665e;--pan:#ffffff;--bd:#d9d4c9;--ac:#d3261d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=&quot;light&quot;]){--bg:#141312;--fg:#ece8df;--mut:#a6a095;--pan:#1f1d1b;--bd:#35322d;--ac:#ff6f60}}
+:root[data-theme=&quot;dark&quot;]{--bg:#141312;--fg:#ece8df;--mut:#a6a095;--pan:#1f1d1b;--bd:#35322d;--ac:#ff6f60}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Georgia,&quot;Iowan Old Style&quot;,serif}
+main{max-width:1100px;margin:0 auto;padding:4px 0 12px}
+h1{font-size:1.7rem;margin:0 0 4px;font-weight:600}
+.sub{color:var(--mut);margin:0 0 16px;max-width:68ch}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.card{background:var(--pan);border:1px solid var(--bd);border-radius:8px;padding:12px}
+canvas{display:block;width:100%;touch-action:none}
+#c3{height:460px;cursor:grab}
+#cd{width:240px;height:240px;margin:6px auto;cursor:crosshair}
+.row{display:flex;align-items:center;gap:10px;margin:8px 0;font:14px system-ui,sans-serif}
+.row label{min-width:104px;color:var(--mut)}
+.row input[type=range]{flex:1}
+select,button{font:14px system-ui,sans-serif;background:var(--bg);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:4px 8px}
+.out{font:15px system-ui,sans-serif;background:var(--bg);border-radius:6px;padding:8px 10px;margin-top:8px}
+.out b{color:var(--ac);font-size:1.15em}
+.cap{font:13px/1.45 system-ui,sans-serif;color:var(--mut);margin:4px 0 0}
+ol{padding-left:20px;max-width:75ch}
+li{margin:6px 0}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;main&gt;
+&lt;h1&gt;The slinky map S³ → S²&lt;/h1&gt;
+&lt;p class=&quot;sub&quot;&gt;Sullivan’s picture: a knotted slinky in space, collapsed so that its tube is pushed over the 2‑sphere and everything outside goes to one point. Rotate the knot, then pick points on the sphere to see what lands on them.&lt;/p&gt;
+&lt;div class=&quot;grid&quot;&gt;
+ &lt;div class=&quot;card&quot;&gt;
+  &lt;canvas id=&quot;c3&quot;&gt;&lt;/canvas&gt;
+  &lt;p class=&quot;cap&quot;&gt;Drag to rotate. Colored lines run along the tube and match the colors of the disc. The solid curve is everything that maps to point A, the dashed curve everything that maps to point B.&lt;/p&gt;
+ &lt;/div&gt;
+ &lt;div class=&quot;card&quot;&gt;
+  &lt;canvas id=&quot;cd&quot;&gt;&lt;/canvas&gt;
+  &lt;p class=&quot;cap&quot; style=&quot;text-align:center&quot;&gt;The slinky’s cross‑section, a disc. Its center is the south pole; its rim and the whole outside of the tube are the north pole, so the disc becomes a sphere. Drag A and B.&lt;/p&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;label&gt;Knot&lt;/label&gt;&lt;select id=&quot;knot&quot;&gt;&lt;option value=&quot;unknot&quot;&gt;unknot&lt;/option&gt;&lt;option value=&quot;trefoil&quot; selected&gt;trefoil&lt;/option&gt;&lt;option value=&quot;fig8&quot;&gt;figure‑eight&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;label&gt;Extra twists&lt;/label&gt;&lt;input id=&quot;k&quot; type=&quot;range&quot; min=&quot;-3&quot; max=&quot;3&quot; step=&quot;1&quot; value=&quot;0&quot;&gt;&lt;span id=&quot;kv&quot;&gt;0&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;label&gt;Tube width&lt;/label&gt;&lt;input id=&quot;R&quot; type=&quot;range&quot; min=&quot;0.05&quot; max=&quot;0.3&quot; step=&quot;0.01&quot; value=&quot;0.2&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;label&gt;&lt;/label&gt;&lt;label style=&quot;min-width:0&quot;&gt;&lt;input id=&quot;spin&quot; type=&quot;checkbox&quot;&gt; spin&lt;/label&gt;&lt;/div&gt;
+  &lt;div class=&quot;out&quot;&gt;Linking number of the A curve and the B curve: &lt;b id=&quot;lk&quot;&gt;–&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:var(--mut)&quot; id=&quot;lkraw&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+&lt;ol&gt;
+ &lt;li&gt;Thicken a knot to a tube. Each cross‑section is a disc, and the tube comes with a framing: a choice of how the disc turns as you go around.&lt;/li&gt;
+ &lt;li&gt;Send the disc onto the sphere with its boundary going to the north pole. Send everything outside the tube to the north pole too. That is a map S³ → S².&lt;/li&gt;
+ &lt;li&gt;The preimage of any other point is a copy of the knot, pushed off along the framing. Two such copies link each other as many times as the framing twists, and that number is the Hopf invariant. Try the twist slider.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/main&gt;
+&lt;script&gt;
+const $=id=&gt;document.getElementById(id), N=480, SIDES=24, TAU=Math.PI*2;
+const knots={
+ unknot:s=&gt;[1.6*Math.cos(s),1.6*Math.sin(s),0],
+ trefoil:s=&gt;[.7*(Math.sin(s)+2*Math.sin(2*s)),.7*(Math.cos(s)-2*Math.cos(2*s)),-.7*Math.sin(3*s)],
+ fig8:s=&gt;{const r=2+Math.cos(2*s);return [.7*r*Math.cos(3*s),.7*r*Math.sin(3*s),.7*Math.sin(4*s)]}};
+const sub=(a,b)=&gt;[a[0]-b[0],a[1]-b[1],a[2]-b[2]],dot=(a,b)=&gt;a[0]*b[0]+a[1]*b[1]+a[2]*b[2],
+ cross=(a,b)=&gt;[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],
+ sc=(a,k)=&gt;[a[0]*k,a[1]*k,a[2]*k],nrm=a=&gt;sc(a,1/Math.hypot(...a));
+let C,Tg,Rm,Al,view={yaw:.6,pitch:.5},pts={A:{u:.6,v:0},B:{u:-.35,v:.5}};
+function build(){
+ C=[];for(let i=0;i&lt;N;i++)C.push(knots[$(&#x27;knot&#x27;).value](TAU*i/N));
+ Tg=C.map((_,i)=&gt;nrm(sub(C[(i+1)%N],C[(i-1+N)%N])));
+ const a=Math.abs(Tg[0][2])&lt;.9?[0,0,1]:[1,0,0];
+ const r=[nrm(cross(a,Tg[0]))];
+ for(let i=0;i&lt;N;i++){
+  const j=(i+1)%N,v1=sub(C[j],C[i]),c1=dot(v1,v1);
+  const rL=sub(r[i],sc(v1,2*dot(v1,r[i])/c1)),tL=sub(Tg[i],sc(v1,2*dot(v1,Tg[i])/c1));
+  const v2=sub(Tg[j],tL),c2=dot(v2,v2);
+  r.push(c2&lt;1e-12?rL:sub(rL,sc(v2,2*dot(v2,rL)/c2)));
+ }
+ const B0=cross(Tg[0],r[0]),beta=Math.atan2(dot(r[N],B0),dot(r[N],r[0]));
+ const k=+$(&#x27;k&#x27;).value;
+ Rm=r.slice(0,N);Al=Rm.map((_,i)=&gt;-beta*i/N+TAU*k*i/N);
+}
+function pt(i,rho,th){
+ const R=Rm[i],B=cross(Tg[i],R),al=Al[i];
+ const n1=[0,1,2].map(m=&gt;Math.cos(al)*R[m]+Math.sin(al)*B[m]),n2=[0,1,2].map(m=&gt;-Math.sin(al)*R[m]+Math.cos(al)*B[m]);
+ return [0,1,2].map(m=&gt;C[i][m]+rho*(Math.cos(th)*n1[m]+Math.sin(th)*n2[m]));
+}
+const curve=(u,v)=&gt;{const rho=Math.hypot(u,v)*(+$(&#x27;R&#x27;).value),th=Math.atan2(v,u);return C.map((_,i)=&gt;pt(i,rho,th))};
+function lk(P,Q){
+ let s=0;
+ for(let i=0;i&lt;N;i++){const i2=(i+1)%N,da=sub(P[i2],P[i]),ma=sc([0,1,2].map(m=&gt;P[i][m]+P[i2][m]),.5);
+  for(let j=0;j&lt;N;j++){const j2=(j+1)%N,db=sub(Q[j2],Q[j]),mb=sc([0,1,2].map(m=&gt;Q[j][m]+Q[j2][m]),.5);
+   const r=sub(ma,mb),d=Math.hypot(...r);s+=dot(r,cross(da,db))/(d*d*d);}}
+ return s/(4*Math.PI);
+}
+// ---- 3D view
+const c3=$(&#x27;c3&#x27;),x3=c3.getContext(&#x27;2d&#x27;);let W,H,dpr;
+function size(){dpr=window.devicePixelRatio||1;W=c3.clientWidth;H=c3.clientHeight;c3.width=W*dpr;c3.height=H*dpr;x3.setTransform(dpr,0,0,dpr,0,0);draw()}
+function proj(p){
+ const cy=Math.cos(view.yaw),sy=Math.sin(view.yaw),cp=Math.cos(view.pitch),sp=Math.sin(view.pitch);
+ const x1=p[0]*cy+p[2]*sy,z1=-p[0]*sy+p[2]*cy,y2=p[1]*cp-z1*sp,z2=p[1]*sp+z1*cp,f=9/(9-z2),S=Math.min(W,H)/5.4;
+ return [W/2+x1*S*f,H/2-y2*S*f,z2];
+}
+function draw(){
+ if(!C)return;
+ const fg=getComputedStyle(document.body).color,R=+$(&#x27;R&#x27;).value;
+ x3.clearRect(0,0,W,H);
+ const segs=[];
+ for(let j=0;j&lt;SIDES;j++){
+  const th=TAU*j/SIDES,col=`hsla(${th*180/Math.PI},80%,62%,.8)`;
+  let prev=proj(pt(0,R,th));
+  for(let i=1;i&lt;=N;i++){const q=proj(pt(i%N,R,th));segs.push({a:prev,b:q,d:(prev[2]+q[2])/2,c:col,w:1.5});prev=q}
+ }
+ [[&#x27;A&#x27;,[2.5]],[&#x27;B&#x27;,[6]]].forEach(([k,[dash]])=&gt;{
+  const p=pts[k],cv=curve(p.u,p.v).map(proj);
+  for(let i=0;i&lt;N;i++){if(k===&#x27;B&#x27;&amp;&amp;Math.floor(i/5)%2)continue;const a=cv[i],b=cv[(i+1)%N];segs.push({a,b,d:(a[2]+b[2])/2+.4,c:fg,w:4.5})}
+  x3.fillStyle=fg;x3.font=&#x27;bold 15px system-ui&#x27;;x3.fillText(k,cv[0][0]+8,cv[0][1]-8);
+ });
+ segs.sort((s,t)=&gt;s.d-t.d);x3.lineCap=&#x27;round&#x27;;
+ for(const s of segs){x3.strokeStyle=s.c;x3.lineWidth=s.w;x3.beginPath();x3.moveTo(s.a[0],s.a[1]);x3.lineTo(s.b[0],s.b[1]);x3.stroke()}
+ for(const k of [&#x27;A&#x27;,&#x27;B&#x27;]){x3.fillStyle=fg}
+}
+// ---- disc
+const cd=$(&#x27;cd&#x27;),xd=cd.getContext(&#x27;2d&#x27;),DS=240,RR=100;let disc;
+function hsl(h,s,l){const a=s*Math.min(l,1-l),f=n=&gt;{const k=(n+h/30)%12;return l-a*Math.max(-1,Math.min(k-3,9-k,1))};return [f(0)*255,f(8)*255,f(4)*255]}
+function initDisc(){
+ const d=window.devicePixelRatio||1;cd.width=DS*d;cd.height=DS*d;
+ const o=document.createElement(&#x27;canvas&#x27;);o.width=cd.width;o.height=cd.height;const ox=o.getContext(&#x27;2d&#x27;),im=ox.createImageData(o.width,o.height);
+ for(let y=0;y&lt;o.height;y++)for(let x=0;x&lt;o.width;x++){
+  const u=(x/d-DS/2)/RR,v=(y/d-DS/2)/RR,r=Math.hypot(u,v);if(r&gt;1)continue;
+  const c=hsl((Math.atan2(v,u)*180/Math.PI+360)%360,.8,.3+.32*r),k=(y*o.width+x)*4;im.data[k]=c[0];im.data[k+1]=c[1];im.data[k+2]=c[2];im.data[k+3]=255}
+ ox.putImageData(im,0,0);disc=o;drawDisc();
+}
+function drawDisc(){
+ const d=cd.width/DS,fg=getComputedStyle(document.body).color;
+ xd.setTransform(d,0,0,d,0,0);xd.clearRect(0,0,DS,DS);xd.drawImage(disc,0,0,DS,DS);
+ xd.strokeStyle=fg;xd.lineWidth=1;xd.beginPath();xd.arc(DS/2,DS/2,RR,0,TAU);xd.stroke();
+ xd.font=&#x27;bold 14px system-ui&#x27;;
+ for(const k of [&#x27;A&#x27;,&#x27;B&#x27;]){const p=pts[k],x=DS/2+p.u*RR,y=DS/2+p.v*RR;
+  xd.fillStyle=fg;xd.beginPath();xd.arc(x,y,8,0,TAU);xd.fill();xd.strokeStyle=&#x27;#fff&#x27;;xd.lineWidth=2;xd.stroke();
+  xd.fillStyle=&#x27;#fff&#x27;;xd.textAlign=&#x27;center&#x27;;xd.textBaseline=&#x27;middle&#x27;;xd.fillText(k,x,y+.5)}
+}
+function update(){
+ $(&#x27;kv&#x27;).textContent=$(&#x27;k&#x27;).value;build();
+ let seg=0;for(let i=0;i&lt;N;i++)seg=Math.max(seg,Math.hypot(...sub(C[(i+1)%N],C[i])));
+ const sep=(+$(&#x27;R&#x27;).value)*Math.hypot(pts.A.u-pts.B.u,pts.A.v-pts.B.v);
+ if(sep&lt;2.5*seg){$(&#x27;lk&#x27;).textContent=&#x27;–&#x27;;$(&#x27;lkraw&#x27;).textContent=&#x27;A and B are too close for a reliable count. Drag them apart or widen the tube.&#x27;;}
+ else{const v=lk(curve(pts.A.u,pts.A.v),curve(pts.B.u,pts.B.v));
+ $(&#x27;lk&#x27;).textContent=Math.round(v);$(&#x27;lkraw&#x27;).textContent=&#x27;(computed from a Gauss integral: &#x27;+v.toFixed(2)+&#x27;)&#x27;;}
+ draw();drawDisc();
+}
+// ---- interaction
+let drag=null;
+function dpos(e){const r=cd.getBoundingClientRect();return [(e.clientX-r.left)/r.width*DS,(e.clientY-r.top)/r.height*DS]}
+function setPt(k,e){let [x,y]=dpos(e),u=(x-DS/2)/RR,v=(y-DS/2)/RR,r=Math.hypot(u,v);if(r&gt;.96){u*=.96/r;v*=.96/r}pts[k]={u,v};update()}
+cd.addEventListener(&#x27;pointerdown&#x27;,e=&gt;{const [x,y]=dpos(e);let best=null,bd=1e9;
+ for(const k of [&#x27;A&#x27;,&#x27;B&#x27;]){const dd=Math.hypot(x-DS/2-pts[k].u*RR,y-DS/2-pts[k].v*RR);if(dd&lt;bd){bd=dd;best=k}}
+ drag={t:&#x27;pt&#x27;,k:best};cd.setPointerCapture(e.pointerId);setPt(best,e)});
+cd.addEventListener(&#x27;pointermove&#x27;,e=&gt;{if(drag&amp;&amp;drag.t===&#x27;pt&#x27;)setPt(drag.k,e)});
+cd.addEventListener(&#x27;pointerup&#x27;,()=&gt;drag=null);
+c3.addEventListener(&#x27;pointerdown&#x27;,e=&gt;{drag={t:&#x27;v&#x27;,x:e.clientX,y:e.clientY};c3.setPointerCapture(e.pointerId);c3.style.cursor=&#x27;grabbing&#x27;});
+c3.addEventListener(&#x27;pointermove&#x27;,e=&gt;{if(drag&amp;&amp;drag.t===&#x27;v&#x27;){view.yaw+=(e.clientX-drag.x)*.008;view.pitch=Math.max(-1.5,Math.min(1.5,view.pitch+(e.clientY-drag.y)*.008));drag.x=e.clientX;drag.y=e.clientY;draw()}});
+c3.addEventListener(&#x27;pointerup&#x27;,()=&gt;{drag=null;c3.style.cursor=&#x27;grab&#x27;});
+[&#x27;knot&#x27;,&#x27;k&#x27;,&#x27;R&#x27;].forEach(i=&gt;$(i).addEventListener(&#x27;input&#x27;,update));
+function spin(){if($(&#x27;spin&#x27;).checked&amp;&amp;!drag){view.yaw+=.008;draw()}requestAnimationFrame(spin)}
+window.addEventListener(&#x27;resize&#x27;,size);
+matchMedia(&#x27;(prefers-color-scheme:dark)&#x27;).addEventListener(&#x27;change&#x27;,()=&gt;{draw();drawDisc()});
+build();size();initDisc();update();spin();
+&lt;/script&gt;
+&lt;script&gt;
+(function(){function post(){parent.postMessage({slinkyHeight:Math.ceil(document.body.getBoundingClientRect().height)+8},&#x27;*&#x27;)}
+addEventListener(&#x27;load&#x27;,post);addEventListener(&#x27;resize&#x27;,post);if(window.ResizeObserver)new ResizeObserver(post).observe(document.body)})();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></figure><p>It is remarkable that anyone can now produce a nice visualization like this without knowing how to code. And it is probably possible to generate this without really understanding the mathematical details of the argument (although, my first try contained mistakes, for instance the linking number between the pre-images of A and B was something absurd, strange wording, which I then corrected… the wording is still a little awkward, no?).</p><p>However, generating a picture like this with AI, hearing the story from someone who endured and overcame the pitfalls in the process, like Sullivan, or finding it in a book or on the internet is no substitute for arriving at the insight yourself by working through the technical details and distilling them into a simple conceptual picture – if you are serious about understanding. Generating such a visualization is a nice way of revisiting and appreciating mathematics one has thought about before. But for someone encountering these ideas for the first time and wanting to get to the bottom of them, I believe long periods of independent thought are indispensable. I worry that students might lose the patience to endure this wonderful process, by relying too much on LLMs too early in their career (or because of the pressures of the academic job market or non-sense competition).</p><p>The visualization above does not replace the technical details behind the proof that “framed cobordism classes of links in the 3-sphere correspond exactly to homotopy classes of maps from the 3-sphere to the 2-sphere”, nor does it explain, by itself, why “the third homotopy group of the 2-sphere is the integers”. There is also beauty in the machinery that makes the correspondence work, including the basic calculus involved, like <a href="https://en.wikipedia.org/wiki/Sard%27s_theorem" rel="noopener" target="_blank">Sard’s theorem</a>. These techniques are also essential not only for understanding the argument but also for being able to use the underlying ideas effectively in other contexts. I think the real beauty (and power, I would say) is really in how a simple idea or picture emerges from this technical machine, in the interplay between these two, in this compression process.</p><p>Understanding mathematics that someone else has already developed certainly involves this distillation process of its technical details down to the essential idea. In a sense, it is a bit like getting inside the mind of those who first understood it and retracing the path by which they arrived at the insight. Producing new mathematics within an established tradition often runs in the opposite direction. One first learns a wide range of techniques and develops a substantial technical background. Then, when a simple idea emerges that explains something deep, those techniques are brought to bear on filling in the technical details and making the insight precise – in the process one might discover that the original idea needs to be modified, tweaked, or discarded.</p><p>If anything, the current moment should remind us that the goal of mathematics is not simply to certify more statements as correct. It is to understand. The pursuit of simplicity is not merely a matter of taste or an aesthetic preference added after the real work is done, I think it is central to the ongoing <em> long conversation </em> of mathematics.</p></article></main></div><script>
+addEventListener('message',function(e){var f=document.getElementById('slinky');
+if(f&&e.source===f.contentWindow&&e.data&&e.data.slinkyHeight)f.style.height=e.data.slinkyHeight+'px'});
+</script></body></html>
