@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>La IA y la Conjetura de Schanuel: dos profundos cambios de paradigma | Vislumbres</title>
+<meta content="La IA y la Conjetura de Schanuel: dos profundos cambios de paradigma, por Fernando Zalamea." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="Vislumbres" property="og:site_name"/>
+<meta content="Vislumbres: “La IA y la Conjetura de Schanuel: dos profundos cambios de paradigma”" property="og:title"/>
+<meta content="Por Fernando Zalamea" property="og:description"/>
+<meta content="https://vislumbres.github.io/ia-conjetura-schanuel/" property="og:url"/>
+<meta content="https://vislumbres.github.io/push.png" property="og:image"/>
+<meta content="A woman pushing a blue cart painted with a red question mark, in front of a city skyline." property="og:image:alt"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="Vislumbres: “La IA y la Conjetura de Schanuel: dos profundos cambios de paradigma”" name="twitter:title"/>
+<meta content="https://vislumbres.github.io/push.png" name="twitter:image"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='34' fill='%23d3261d'/%3E%3C/svg%3E" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--paper:#fbfaf7;--ink:#161616;--mid:#6b665e;--line:#d9d4c9;--red:#d3261d;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#141312;--ink:#ece8df;--mid:#a6a095;--line:#35322d;--red:#ff6f60}}
+:root[data-theme="dark"]{--paper:#141312;--ink:#ece8df;--mid:#a6a095;--line:#35322d;--red:#ff6f60}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.22rem/1.72 Newsreader,"Iowan Old Style",Georgia,serif;-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:74rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+/* masthead */
+.mast{display:flex;flex-direction:column;align-items:center;gap:1.1rem;padding:2.6rem 0 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 20%,var(--line))}
+.brand{font:400 clamp(1.9rem,7.5vw,3.5rem)/1 "Libre Caslon Display",Georgia,serif;letter-spacing:.16em;text-indent:.16em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.mast nav{padding-bottom:1.1rem}
+.mast nav a{font:600 .74rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.24em;text-indent:.24em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.mast nav a:hover{color:var(--red)}
+/* home */
+.index{list-style:none;margin:3.2rem auto 5rem;padding:0;text-align:center}
+.index li{display:flex;flex-direction:column;align-items:center;padding:1.5rem 0 3.5rem}
+.index li>div{max-width:46rem}
+.index time{font:600 .72rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin-bottom:1rem}
+.index h2{font:400 clamp(1.7rem,4.5vw,2.5rem)/1.15 "Libre Caslon Display",Georgia,serif;text-wrap:balance;margin:0 0 .8rem}
+.index h2 a{color:var(--ink);text-decoration:none}.index h2 a:hover{color:var(--red)}
+.index .author{font-style:italic;font-weight:400;font-size:1.15rem;color:var(--mid);margin:0}
+.index .author a{text-decoration:none}
+.index p{margin:0;color:var(--mid)}
+/* essay */
+.post{max-width:44rem;margin:0 auto}
+.post .date{font:600 .72rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);text-align:center;margin:3rem 0 1.2rem}
+.post>h1:first-child{margin-top:3rem}
+.post h1{font:400 clamp(1.8rem,4.8vw,2.6rem)/1.15 "Libre Caslon Display",Georgia,serif;text-wrap:balance;text-align:center;letter-spacing:-.01em;margin:0 0 1.1rem}
+.post .byline{font:600 .78rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-align:center;margin:0 0 3rem}
+.post .byline a{text-decoration:none}
+.post .byline .au{display:block;line-height:1.5;margin-bottom:1rem}.post .byline .au:last-child{margin-bottom:0}
+.post .byline .aff{display:block;text-transform:none;letter-spacing:.03em;font-weight:400;font-size:.92rem;color:var(--mid);margin-top:.3rem}
+.post p{margin:0 0 1.3rem}
+.epigraph{margin:0 1.5rem 3rem}
+.epigraph p{font-style:italic;font-size:1.08rem;line-height:1.6;margin:0 0 .9rem}
+.epigraph footer{font:600 .72rem/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mid)}
+.epigraph + p{font-size:1.55rem;line-height:1.38;margin:0 0 2rem}
+.quote{margin:2rem 0 2.2rem 2rem;font-size:1.08rem;line-height:1.65}
+.quote p{margin:0 0 .85rem}.quote p:last-child{margin:0}
+.red{color:var(--red)}
+.gallery{display:flex;gap:1rem;align-items:flex-start;width:min(100%,calc(var(--h) * var(--sum)));margin:2.6rem auto}
+.grp{margin:0;min-width:0}.imgs{display:flex;gap:.35rem;align-items:flex-start}
+.imgs img{width:100%;height:auto;min-width:0;display:block}
+figcaption{font:600 .7rem/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);margin-top:.7rem}
+figcaption a{color:var(--ink);text-decoration-color:var(--red)}
+sup.fn{font-size:.66em;line-height:0;margin-left:.06em}
+.ref{text-decoration:none;font-weight:600}
+.sn{display:none}
+@media (min-width:80rem){
+ .sn{display:block;float:right;clear:right;width:14.5rem;margin:.3rem -17rem 1rem 0;font-size:.84rem;line-height:1.45;color:var(--mid);overflow-wrap:anywhere}
+ .sn b{color:var(--red);margin-right:.3rem}
+}
+.post h2{font:600 .74rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin:4rem 0 1.2rem}
+.refs{font-size:.95rem;line-height:1.55;color:var(--mid);padding-left:1.6rem}
+.refs li{margin:0 0 .65rem;padding-left:.3rem;overflow-wrap:anywhere}
+.refs li::marker{color:var(--red)}
+.refs li:target,.refs li.flash{background:color-mix(in srgb,var(--red) 14%,transparent)}
+footer.site{color:var(--mid);font-size:.9rem;margin-top:4rem;padding:1.4rem 0 2.5rem}
+@media (max-width:40rem){.mast{padding-top:1.8rem}.epigraph{margin-left:.5rem;margin-right:.5rem}.quote{margin-left:1rem}}
+
+.post a{overflow-wrap:anywhere}
+.post ol,.post ul{margin:0 0 1.35rem;padding-left:1.7rem}
+.post li{margin:.45rem 0}
+</style>
+</head><body><div class="wrap"><header class="mast"><a class="brand" href="https://vislumbres.github.io/">Vislumbres</a><nav><a href="https://vislumbres.github.io/#/about">About</a></nav></header><main><article class="view post" data-title="La IA y la Conjetura de Schanuel: dos profundos cambios de paradigma" id="post-ia-conjetura-schanuel"><p class="date">18 de diciembre de 2026</p><h1>La IA y la Conjetura de Schanuel: dos profundos cambios de paradigma</h1><p class="byline" style="line-height:1.8"><a href="https://es.wikipedia.org/wiki/Fernando_Zalamea" rel="noopener" target="_blank">Fernando Zalamea</a><br/>Universidad Nacional de Colombia</p>
+<p>Un rápido recuento de algunas de las resoluciones más impactantes de la IA, en problemas de altas matemáticas, en el último semestre, nos deja boquiabiertos:</p>
+<ol>
+<li>Conjetura de la Distancia Unitaria (OpenAI, Mayo 2026)</li>
+<li>Conjetura del Jacobiano (Alpöge-Claude, Julio 2026)</li>
+<li>Navier-Stokes (OpenAI, Septiembre 2026)</li>
+<li>Cuasi-Riemann (OpenAI, Octubre 2026)</li>
+<li>Hipótesis de Riemann Extendida (Alpöge-Claude, Noviembre 2026)</li>
+<li>Conjetura de Poincaré suave (OpenAI, Diciembre 2026)</li>
+<li>Conjetura abc (Alpöge-Claude, OpenAI, Diciembre 2026)</li>
+<li>Conjetura de Schanuel (OpenAI, Diciembre 2026).</li>
+</ol>
+<p>Si algunos de los logros se dirigieron a entender el aspecto <em>negativo</em> de los problemas (contraejemplos sofisticados en los casos 1, 2, 3, 6), llevando a creer (erróneamente) que la IA era solo hábil para detectar singularidades dentro de la “envolvente convexa” de las matemáticas, muy pronto los avances mayores se han elevado en la construcción <em>positiva</em> de soluciones (casos 4, 5, 7, 8). Aún después de la prueba Alpöge-Claude de la Hipótesis de Riemann, la resistencia a aceptar que la IA estaba ya <em>creando nuevas ideas</em> ha sido muy fuerte. La situación ha sido tan innovadora que parte de la comunidad matemática, usualmente proactiva y a la vanguardia, ha exhibido un cierto nerviosismo conservador, sintiéndose “atacada” por las grandes compañías de IA. El hecho es que las grandes resoluciones/revoluciones (particularmente 7 y 8) están ya mostrando <em>nuevas arquitectónicas estructurales</em> para abrir caminos inéditos para el pensamiento matemático. Así, un <em>primer profundo cambio de paradigma</em>, contrariamente a muchos prejuicios anteriores, indica que ya <em>se puede probar que las máquinas piensan</em>, crean, inventan. No es claro aún (Diciembre 15 2026) que una combinación de LLMs pueda producir quiebres tan profundos en matemáticas como aquellos de las obras de Galois, Riemann, Poincaré o Grothendieck, pero todo está por verse. Lo que sí está claro es que la IA ha producido en los últimos meses aportes extremadamente relevantes, a la altura de muchos Medallistas Fields.</p>
+<p>De hecho, las pruebas de la Conjetura abc y de la Conjetura de Schanuel ya superan fácilmente el ámbito de los humanos Fields. Las eventuales apariciones de</p>
+<ul>
+<li>los <em>shtukas absolutos</em> (Alpöge-Claude sobre abc – para una “ingeniería en reverso” que explicita los shtukas sobre el espectro de los enteros, ver José Bronx, <a href="https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/tree/main" rel="noopener" target="_blank">https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/tree/main</a>)</li>
+<li>y de una <em>geometría aritmética tensorial</em> (OpenAI sobre Schanuel – ver <a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf" rel="noopener" target="_blank">https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf</a>)</li>
+</ul>
+<p>abren compuertas para un entendimiento de la teoría de números, inconcebible hace unas pocas semanas atrás. El caso de la Conjetura de Schanuel es especialmente impactante, pues el simple hecho de que no se supiera si <em>(e+π)</em> era trascendente (una de las muchas consecuencias de la Conjetura) –150 años después (!) de las heroicas pruebas de la trascendencia de <em>e</em> (Hermite 1873) y de π (Lindeman 1882)– muestra la enorme complejidad del problema. Por lo poco que puede colegirse aún del programa de <em>geometría aritmética tensorial</em> propuesto por OpenAI, está surgiendo allí <em>otro profundo cambio de paradigma</em> que debería alterar hondamente el pensamiento matemático. Esto puede también estar en conexión con la <em>excelencia cuasiminimal</em> de Zilber (comentario de Andrés Villaveces, Diciembre 14 2026), con la que Zilber construyó un modelo, del tamaño del continuo, donde se satisface Schanuel.</p>
+<p>Lo anterior se puede expresar en pocas palabras gracias a una <em>inversión fundamental</em>. Una de las grandes creencias de la matemática moderna ha sido la construcción de la multiplicación basándose en la suma (Grassmann, Cantor, Peirce, Peano), hasta “canonizar” la definición recursiva de la multiplicación gracias a la suma (ordinales de Cantor, axiomas de Peano). Podríamos llamar a esto el <em>canon analítico-conjuntista</em> de cómo la multiplicación está amarrada a la suma. Sin embargo, la IA poco sabe de cánones o autoridades, y explora con gran desparpajo, en contra de cualquier actitud tradicional, todos los caminos posibles. Dentro de la geometría aritmética tensorial parecería estar dándose un importante revolcón a ese canon. Siguiendo un comentario acertado de Alex Cruz (Diciembre 13 2026), ahora <em>la suma se amarra por la multiplicación</em>, algo inimaginable para un humano (aún tipo Fields) en las circunstancias actuales, donde un lastre gigantesco de preconcepciones previas impedía ver lo diferente. Podríamos llamar a este cambio de paradigma un <em>contracanon sintético-geómetrico</em>. Los enlaces propuestos en este contracanon son tan sorprendentes como deslumbrantes: tensores en un plano euclideano asociados a extensiones de números, operadores y funcionales geométricos asociados a cálculos de optimización y distancia para números algebraicos, transferencias y obstrucciones en aproximaciones entre lo local y lo global, pruebas por contradicción ligadas a la desviación del comportamiento esperado de raíces de funciones <em>L</em>, etc. De esta manera, la capacidad extraordinaria de la IA para acercar técnicas remotas produce verdaderos cambios de visión.</p>
+<p>Yendo aún más allá, según Steven Strogatz (Diciembre 14 2026), la combinación de los shtukas absolutos y la geometría aritmética tensorial podría eventualmente generar una “gran síntesis unificadora” en matemáticas. Desde el punto de vista de la filosofía del pensamiento matemático, la situación es fascinante, pues muestra, una vez más, las limitantes de un reduccionismo analítico (particularmente aberrante en la filosofía analítica anglosajona) que ha impedido que la matemática se desarrolle de forma natural por vías alternativas al canon fundacional clásico. En ese sentido, parecería que la IA va a ayudar a escapar de muchos prejuicios, va a romper muchos dogmas, va a superar el lastre conservador de las élites especialistas, y con ello, va a seguir afianzando el precepto de Cantor, según el cual “la esencia de las matemáticas reside en su libertad”.</p>
+</article></main></div></body></html>
